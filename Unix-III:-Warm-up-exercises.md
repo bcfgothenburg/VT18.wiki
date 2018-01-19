@@ -65,7 +65,7 @@ Copy `occurrenceTable.txt` from from `/home/marcela/unix/files/`.
 This table contains mutation counts for different samples.
 
 ***
-<img src="https://github.com/bcfgothenburg/VT18/blob/master/occurence.PNG" width="50%">.
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/occurence.PNG" width="60%">.
 ***
  Filter and reformat the file so we display a table with mutations that:
 
