@@ -46,7 +46,7 @@ This file format contains a list of SNPs and it is somehow difficult to
 read. 
 
 ***
-![Example of a VCF file](https://github.com/bcfgothenburg/VT18/blob/master/vcf2.png)
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/vcf3.PNG" width="80%">.
 ***
 So to make it easier, we will reformat the list so we have only the following columns:
 
@@ -65,7 +65,7 @@ Copy `occurrenceTable.txt` from from `/home/marcela/unix/files/`.
 This table contains mutation counts for different samples.
 
 ***
-![Example of a VCF file](https://github.com/bcfgothenburg/VT18/blob/master/occurence.PNG)
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/occurence.PNG" width="50%">.
 ***
  Filter and reformat the file so we display a table with mutations that:
 
