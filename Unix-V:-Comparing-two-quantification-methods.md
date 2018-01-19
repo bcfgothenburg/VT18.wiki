@@ -67,6 +67,6 @@ Select the top 50 most expressed genes for each approach.
 
  
 ***
-### Next: [Unix VI: Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Disease-causing-mutations) 
-### Previous: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
+### Next: [Unix VI: Disease causing mutations](https://github.com/bcfgothenburg/VT18/wiki/Unix-VI:-Disease-causing-mutations) 
+### Previous: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/VT18/wiki/Unix-IV:-NGS-data-quality) 
 
