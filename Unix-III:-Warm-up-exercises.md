@@ -46,7 +46,7 @@ This file format contains a list of SNPs and it is somehow difficult to
 read. 
 
 ***
-![Example of a VCF file](https://github.com/bcfgothenburg/VT18/blob/master/vcf.png)
+![Example of a VCF file](https://github.com/bcfgothenburg/VT18/blob/master/vcf2.png)
 ***
 So to make it easier, we will reformat the list so we have only the following columns:
 
@@ -62,7 +62,12 @@ So to make it easier, we will reformat the list so we have only the following co
 ## 3) Filter and reformat a *TSV* file
 
 Copy `occurrenceTable.txt` from from `/home/marcela/unix/files/`.
-This table contains mutation counts for different samples. Filter and reformat the file so we display a table with mutations that:
+This table contains mutation counts for different samples.
+
+***
+![Example of a VCF file](https://github.com/bcfgothenburg/VT18/blob/master/occurence.PNG)
+***
+ Filter and reformat the file so we display a table with mutations that:
 
  * are from the ``CDR1`` region _(look at the column names and reformat)_
  * have an aminoacid change _(look at the data from the first column and reformat)_
