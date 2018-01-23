@@ -8,7 +8,7 @@ _Course: VT18 Unix with applications to next generation sequencing data (SC00025
 First copy files used for exercises:
 
 ```
-cp /home/marcela/unix/files/day2.tar .
+cp /home/marcela/unix/filesKT/day2.tar .
 ```
 extract the files in the archive
 
@@ -54,11 +54,18 @@ Q12. Suggest a command to find all files in your directory with the extension **
 
 Q13. When would you prefer to use the above **find** command instead of the command ls **``*.txt``**?
 
+## comm
+
+Q14 Write a command that outputs the gene-names that are found in both the files **``genelist.txt``** and **``genelist2.txt``**
+
+Q15 Write a command that outputs the gene-names that are unique to **``genelist2.txt``**
+
 ## A combination of commands and piping
 
-Q14. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated ``lincRNA``?
+Q16. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated ``lincRNA``?
 
-Q15. What is the command to extract the accession codes _(like AY156735.1 in the line ">gi|24209941|gb|AY156735.1| HIV-1 clone P2.BCM.RT from USA reverse transcriptase (pol) gene, partial cds")_ from the file **``rt.fa``**?
+Q17. What is the command to extract the accession codes _(like AY156735.1 in the line ">gi|24209941|gb|AY156735.1| HIV-1 clone P2.BCM.RT from USA reverse transcriptase (pol) gene, partial cds")_ from the file **``rt.fa``**?
+
 
 
 ***
