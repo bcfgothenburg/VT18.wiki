@@ -56,9 +56,9 @@ Q13. When would you prefer to use the above **find** command instead of the comm
 
 ## comm
 
-Q14 Write a command that outputs the gene-names that are found in both the files **``genelist.txt``** and **``genelist2.txt``**
+Q14. Write a command that outputs the gene-names that are found in both the files **``genelist.txt``** and **``genelist2.txt``**
 
-Q15 Write a command that outputs the gene-names that are unique to **``genelist2.txt``**
+Q15. Write a command that outputs the gene-names that are unique to **``genelist2.txt``**
 
 ## A combination of commands and piping
 
