@@ -6,7 +6,7 @@ _Course: VT18 Unix with applications to next generation sequencing data (SC00025
 ![Example of FastQC output](https://github.com/bcfgothenburg/HT17/blob/master/qc.PNG)
 ***
 
-Copy ``Fly_R1.fastq.gz`` and ``Fly_2.fastq.gz`` from ``/home/marcela/unix/files``
+Copy ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` from ``/home/marcela/unix/files``
 
 Have a look at the files.
 
