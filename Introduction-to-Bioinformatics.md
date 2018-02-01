@@ -1,18 +1,15 @@
 ### Course: VT18 Master Medical Biometry/Biostatistics, Introduction to Bioinformatics, Medizinische Fakultät Heidelberg 
 <hr>
 
-
 Some exercises for the course:
 
-  * [Information Resources](https://github.com/bcfgothenburg/VT18/wiki/BioInf-I:-NCBI) 
-  * [Examining HIV genes and proteins](https://github.com/bcfgothenburg/VT18/wiki/BioInf-II:-Examining-HIV-genes-and-proteins)
-  * [Expression in gastric cancer](https://github.com/bcfgothenburg/VT18/wiki/BioInf-III:-Expression-in-gastric-cancer) 
+  * Information resources
+    * [NCBI](https://github.com/bcfgothenburg/VT18/wiki/BioInf-I:-NCBI) 
+    * [UCSC](https://github.com/bcfgothenburg/VT18/wiki/BioInf-II:-UCSC)
+    * [Ensembl](https://github.com/bcfgothenburg/VT18/wiki/BioInf-III:-Ensembl)
 
-Gene expression in visceral leishmaniasis
+  * [Examining HIV genes and proteins](https://github.com/bcfgothenburg/VT18/wiki/BioInf-IV:-Examining-HIV-genes-and-proteins)
+  * [Expression in gastric cancer](https://github.com/bcfgothenburg/VT18/wiki/BioInf-V:-Expression-in-gastric-cancer) 
+  * [Attempt of murder?](https://github.com/bcfgothenburg/VT18/wiki/Unix-VI:-Attempt-of-murder%3F)
 
-These exercises will cover the following:
 
- * NCBI, UCSC and Ensembl
- * Open reading frames, translation, BLAST, multiple alignments
- * Differential expression on RNAseq data
- * Functional analysis
