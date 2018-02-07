@@ -1,7 +1,7 @@
 ### Course: VT18 Master Medical Biometry/Biostatistics, Introduction to Bioinformatics, Medizinische Fakultät Heidelberg 
 <hr>
 
-**The purpose of these exercises is to introduce you to the post-processing of RNA-seq data, in this case the differential expression analysis and pathway analysis.**
+**The purpose of these exercises is to introduce you to the post-processing of RNA-seq data, in this case the differential expression analysis.**
 
 >Provide answers to questions that are marked with 'Q'.
 
