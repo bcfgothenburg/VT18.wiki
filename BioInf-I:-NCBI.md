@@ -76,14 +76,15 @@ You can see here for what parts of the protein that there are known
 
 Right click in the entry ID ``1RFN`` and open in a new window. 
 
+>Q13. What are the weights of the two different chains?
+
 Click on the Menu (top-right), right click on the ``3D Visualisation`` link
 and open in a new window. Play 
 around with different views of the structure.
 
->Q13. For this structure you can find three bound ligands, 
+>Q14. For this structure you can find three bound ligands, 
 which are they and to what chain do they bind?
 
->Q14. What are the weights of the two different chains?
 
 ## OMIM database
 
