@@ -99,8 +99,6 @@ In this case, only the one we have created is shown. Click on ``go to genome bro
 
 >Q7. In this case what is the name of the gene overlapping with your custom tracks?
 
->Q8. What is the information that you would submit to highlight the first exon of the human factor IX gene?
-
 ***
 **Move on to: [BioInf III: Ensembl](https://github.com/bcfgothenburg/VT18/wiki/BioInf-III:-Ensembl)**
 
@@ -120,15 +118,15 @@ Below is a primer pair designed to amplify one exon from a human gene;
 Try ``BLAT``  under ``Tools`` in UCSC to find the location of the sequence. 
 (Still use the Human assembly hg19) and answer the following questions:
 
->Q9. For both primers what is the start and end position in bps? 
+>Q8. For both primers what is the start and end position in bps? 
 
->Q10. Are the primers unique? and what strand do they bind? 
+>Q9. Are the primers unique? and what strand do they bind? 
 
->Q11. What is the name of the gene the primers target?
+>Q10. What is the name of the gene the primers target?
 
->Q12. What is the number of the exon that is supposed to be amplified? 
+>Q11. What is the number of the exon that is supposed to be amplified? 
 
->Q13. On what chromosome is the gene situated?
+>Q12. On what chromosome is the gene situated?
 
 
    
