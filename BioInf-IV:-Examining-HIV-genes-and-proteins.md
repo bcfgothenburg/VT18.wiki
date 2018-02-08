@@ -81,7 +81,7 @@ Use the ``rev_prot.fa`` (the reverse transcriptase in HIV) and use it as query
 
 You should find numerous hits that correspond to REV proteins from different HIV-1 isolates, that have good e-values (e-values smaller than 0.001). Compare some of this hits to the ones that have e-values greater than 0.001.
 
->Q5. What are some differences among these hits?
+>Q5. List some differences
 
 You may also find hits to REV proteins from human HIV-2 and monkey viruses named Simian immunodeficiency virus (SIV). (These have names in swissprot REV_HV2* and REV_SIV*, respectively).
 
@@ -122,6 +122,10 @@ Use [ClustalO](http://www.ebi.ac.uk/Tools/msa/clustalo/) again and make a multip
 Examine closely the alignment. You should be able to identify two amino acid positions that have been mutated in all the AZT resistant strains. These mutations are responsible of their resistance to the drug. 
 
 >Q9. What are these positions and what are the amino acid changes?
+
+***
+**If you have time at the end of the practical feel free to do this section**
+***
 
 ## HIV-1 RT structure
 
