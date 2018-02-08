@@ -79,3 +79,4 @@ and select ``Gene ID, Chromosome, Start, End and Orthology confidence``. Count a
 ***
 ### Previous: [Genome Browsers II: UCSC](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-II:-UCSC)
 
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
