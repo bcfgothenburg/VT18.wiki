@@ -220,6 +220,6 @@ Try to plot some other genes
 ***
 **If you have time at the end of the practical feel free to move on to the next session**
 
-[BioInf VI: Functional expression in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/BioInf-VI:-Functional-expression-in-visceral-leishmaniasis)
+[BioInf VI: Functional annotation in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/BioInf-VI:-Functional-annotation-in-visceral-leishmaniasis)
 ***
 ### Previous: [Introduction to Bioinformatics](https://github.com/bcfgothenburg/VT18/wiki/Introduction-to-Bioinformatics)
