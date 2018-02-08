@@ -20,7 +20,7 @@ If these are not available, look [here](http://emboss.sourceforge.net/servers/#e
 
 ## Open Reading Frames
 
-Protein synthesis (translation) always starts at the codon AUG (translated to M). Let's examine the complete nucleotide sequence of the HIV genome: ``genome_dna.fasta``. The EMBOSS program ``plotorf`` identifies open reading frames that start with such a codon and shows them graphically. Locate the program in one of the servers and run with default parameters. 
+Protein synthesis (translation) always starts at the codon AUG (translated to M). Let's examine the complete nucleotide sequence of the HIV genome: ``genome_dna.fa``. The EMBOSS program ``plotorf`` identifies open reading frames that start with such a codon and shows them graphically. Locate the program in one of the servers and run with default parameters. 
 
 Compare the ORFs you got to these proteins:
 
