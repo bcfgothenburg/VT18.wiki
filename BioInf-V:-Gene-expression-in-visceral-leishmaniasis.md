@@ -7,7 +7,9 @@
 
 ## The Data
 
-Leishmaniasis, is a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies. Samples from infected and healthy individuals were sequenced. You can find the article of this study [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446). The raw data (``fastq`` files) can be dowloaded from the [ENA](http://www.ebi.ac.uk/ena) (European Nucleotide Archive) database, under the project ``E-MTAB-4902``. 
+Leishmaniasis, is a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies. Samples from infected and healthy individuals were sequenced. You can find the article of this study [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446). The raw data (``fastq`` files) were downloaded from the [ENA](http://www.ebi.ac.uk/ena) (European Nucleotide Archive) database, under the project ``E-MTAB-4902``. 
+
+These samples were mapped towards the human genome and gene counts were generated and stored in ``geneCounts.txt``. Download the file if you don't already have it.
 
 These are the samples used:
 	
@@ -22,7 +24,7 @@ These are the samples used:
 | ERR1523948    | Visceral Leishmaniasis | VL2   |
 | ERR1523949    | Visceral Leishmaniasis | VL3   |
 
-After processing the raw data (QC, alignment and counting), we can do a differential expression analysis. There are many software packages for this, such as ``DESeq2`` and ``edgeR``. We use the read counts per gene as input.
+There are many software packages for this, such as ``DESeq2`` and ``edgeR``. We use the read counts per gene as input.
 
 ## DE analysis (DESeq2)
 
