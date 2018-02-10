@@ -43,6 +43,7 @@ Load the following libraries:
 ```r
 library(DESeq2)
 library(pheatmap)
+library("RColorBrewer")
 ```
 Let's define the metadata for our samples, this will set the colors to be displayed in our graphs and define the grouping for the analysis:
 
@@ -103,7 +104,9 @@ rownames(sampleDistMtx) <- sampleNames
 colnames(sampleDistMtx) <- sampleNames
 
 # Plotting the distances
-pheatmap(sampleDistMtx, cluster_rows=sampleDist, cluster_cols=sampleDist, main="Sample distances", fontsize_row=12, annotation_col=annotation_col, annotation_colors=annotation_colors)
+hmcol=colorRampPalette( rev(brewer.pal(9, "Blues")) )(100)
+pheatmap(sampleDistMtx, cluster_rows=sampleDist, cluster_cols=sampleDist, main="Sample distances", fontsize_row=12, annotation_col=annotation_col, annotation_colors=annotation_colors, col=hmcol)
+
 ```
 
 >Q1. Is the clustering consistent with our different groups? 
