@@ -39,7 +39,8 @@ Select the ``O2/CO2 exchange in erythrocytes`` pathway, this will highlight it i
 [Enrichr](http://amp.pharm.mssm.edu/Enrichr/) is an interactive gene list enrichment analysis tool. It compiles
 the information from different sources (transcription, pathways, ontologies, etc ) and compared them to the list of genes we want to analyze using Fisher's exact test and correcting with the Benjamini-Hochberg procedure. The advantage of this tool is that you can have a general idea from different databases, a disadvantage is that you don't have all the capabilities from the original source. 
 
-Paste the same list you have been using from ``VL_vs_Ctrl_DE.txt``, those that are significant using the threshold ``padj < 0.01``. Once it ran, look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
+Use the same list you have been using from ``VL_vs_Ctrl_DE.txt``, those that are significant using the threshold ``padj < 0.01``. In this case, you would need to convert the Ensemble identifiers into gene names. Use BioMart for this.
+Once you have the list, ran Enrichr. Look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
 
 >Q3. Do these results resemble the ones you got using ``GOrilla`` and ``REACTOME``?
 
