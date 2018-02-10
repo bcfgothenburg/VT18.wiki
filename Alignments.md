@@ -1,10 +1,30 @@
 ### Course: VT18 Bioinformatics in Genomics (SC00027)
 <hr>
 
-**The aim of these exercises is to introduce you to the Integrative Genome Viewer (IGV) so you can visualize sequencing data.**
+**The aim of these exercises is to introduce you to the Integrative Genome Viewer (IGV) so you can visualize sequencing data as well as some common statistics.**
 
 >Provide answers to questions that are marked with 'Q'.
    
+## Sequencing quality with FastQC
+
+Alignment files can also be processed with ``FastQC``. Have a look at the ``Exome_fastqc.html``  and ``RNAseq_fastqc.html``.
+
+>Q. What do you think about the quality of the samples?
+
+## Statistics with samtools 
+
+It is common to use ``samtools`` to generate some statistics from the ``BAM`` files.
+
+Open in a text editor the ``Exome.bam.flagstat`` and ``Exome.bam.idxstats``. Inspect them and understand the different numbers, [here](http://www.htslib.org/doc/samtools.html) you can find some help.
+
+>Q. Which chromosome has more sequencing data? 
+
+>Q. What does "properly paired" mean?
+
+>Q. Which percentage of reads may be used to predict fusion genes?
+
+
+
 Now let's visualize the alignment files!
 
 ## Integrative Genome Viewer - IGV
@@ -55,8 +75,7 @@ Now that you know the differences between DNA and RNA sequencing. Toggle the col
 
 >Q. How can you explain the different coloring?
 
-You will be using IGV in the next sessions, so feel free to explore more!
-
+### Good luck!
  
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
