@@ -7,9 +7,9 @@
 
 ## The Data
 
-Leishmaniasis, is a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies. Samples from infected and healthy individuals were sequenced. You can find the article of this study [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446). The raw data (``fastq`` files) were downloaded from the [ENA](http://www.ebi.ac.uk/ena) (European Nucleotide Archive) database, under the project ``E-MTAB-4902``. 
+Leishmaniasis, is a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies. Samples from infected and healthy individuals were sequenced. You can find the article of this study [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446). The raw data (``fastq`` files) was downloaded from the [ENA](http://www.ebi.ac.uk/ena) (European Nucleotide Archive) database, under the project ``E-MTAB-4902``. 
 
-These samples were mapped towards the human genome and gene counts were generated and stored in ``geneCounts.txt``. Download the file if you don't already have it.
+These samples were mapped towards the human genome. Gene counts were generated with ``HTseq`` and stored in ``geneCounts.txt``. Download the file if you don't already have it.
 
 These are the samples used:
 	
