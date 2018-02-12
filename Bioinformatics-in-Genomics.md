@@ -4,7 +4,7 @@
 Some exercises for the course:
 
   * [Genome Browsers](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-I:-NCBI) 
-  * [Alignment visualization](https://github.com/bcfgothenburg/VT18/wiki/Visualization) 
+  * [Alignment visualization](https://github.com/bcfgothenburg/VT18/wiki/Alignments) 
   * [Disease causing mutation in hypermethioninemia](https://github.com/bcfgothenburg/VT18/wiki/Exome-I:-Introduction) 
   * [Gene expression in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-I:-Introduction) 
   * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/Function-I:-GO) 
