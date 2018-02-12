@@ -5,6 +5,10 @@
 
 >Provide answers to questions that are marked with 'Q'.
    
+***
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ncbi.jpg" width="20%">.
+***
+
 Here we will examine the blood coagulation Factor IX, which is associated with the bleeding disease: Hemophilia B.
 
 ## Global search
@@ -128,8 +132,9 @@ Download the list of genes
 
 >Q21. What caution should be made? What would you need to do to manually curate the list?
 
+### Good luck!
 
 ***
 ### Next: [Genome Browsers II: UCSC](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-II:-UCSC)
-
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
