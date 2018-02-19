@@ -5,6 +5,11 @@
 
 >Provide answers to questions that are marked with 'Q'.
    
+***
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ensembl.PNG" width="20%">
+
+***
+
 ## The Browser
 
 Go to the [Ensembl](http://www.ensembl.org/index.html) genome browser and chose the human assembly ``GRCh37/hg19``.
