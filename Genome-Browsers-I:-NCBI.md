@@ -6,7 +6,8 @@
 >Provide answers to questions that are marked with 'Q'.
    
 ***
-<img src="https://github.com/bcfgothenburg/VT18/blob/master/ncbi.jpg" width="20%">.
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ncbi.jpg" width="20%">
+
 ***
 
 Here we will examine the blood coagulation Factor IX, which is associated with the bleeding disease: Hemophilia B.
