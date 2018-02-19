@@ -5,8 +5,14 @@
 **The purpose of these exercises is to introduce a web-based system for accessing genome information and other molecular biology data, the  UCSC Genome Browser.**
 
 >Provide answers to questions that are marked with 'Q'
-   
+
+***
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ucsc.PNG" width="40%">
+
+***
+
 Here we will examine the blood coagulation Factor IX, which is associated with the bleeding disease: Hemophilia B. The same gene we explored at NCBI.
+
 
 ## Genome Browser
 
