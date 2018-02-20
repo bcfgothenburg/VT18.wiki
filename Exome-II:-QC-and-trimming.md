@@ -25,7 +25,7 @@ working with? Would you do any trimming on this data?
 ## QC trimming (FastX) 
 
 
-There are several protocols to follow in order to leave only good quality reads. An it is recommended
+There are several protocols to follow in order to leave only good quality reads. And it is recommended
 to perform this step even when the data looks fine. [``FastX``](http://hannonlab.cshl.edu/fastx_toolkit/) 
 is a collection of command line tools that pre-process FASTA/FASTQ files. We can generate graphs, remove adapters,
 trim based on quality, etc. In the following command, we will first 
