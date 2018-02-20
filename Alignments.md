@@ -5,6 +5,12 @@
 
 >Provide answers to questions that are marked with 'Q'.
    
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/IGV.png" width="80%"></p>
+
+***
+
 ## Sequencing quality with FastQC
 
 Alignment files can also be processed with ``FastQC``. Have a look at the ``Exome_fastqc.html``  and ``RNAseq_fastqc.html``.
