@@ -1,0 +1,110 @@
+### Course: VT18 Bioinformatics in Genomics (SC00027)
+<hr>
+
+**As with any other sequencing application, whenever we end up with lists of genes, we would like to investigate 
+what are their functions and/or to which pathways they belong to, in other words do a functional analysis.**
+
+>Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe the differences between the tools as well. Incorporate relevant graphical representations and your overall conclusions as for the gene ontology and pathways you identified.
+
+>>For all the tools answer: What kind of pathways/functions are significant? Are these related to the type of disease we are analyzing?
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/gorilla.PNG" width="30%"></p>
+
+***
+## GO analysis assignment with GOrilla
+
+[GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
+one single ranked list (ranked by p-value).
+
+For the ``two lists`` approach extract the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold ``padj < 0.05``. If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Paste your extracted `Ensemble IDs directly into the tool ``GOrilla``. 
+
+As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
+
+You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
+
+Tick the option to display results with ``REViGO``.
+
+
+Try the following:
+
+  * Test to look at up-regulated and down-regulated genes separately and see if you get different results from comparing all significant genes together.
+
+  * Test the single ranked list option.
+
+
+
+[REViGO](http://revigo.irb.hr/) is a tool that cluster and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/panther.PNG" width="30%"></p>
+
+***
+## GO enrichment analysis with PANTHER
+
+To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://geneontology.org/page/go-enrichment-analysis)
+
+
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/reactome.PNG" width="30%"></p>
+
+***
+
+## Pathway analysis with REACTOME
+
+Besides the function of the genes, it is also important to place the important genes in a more biological context (aka. pathways). [REACTOME](https://reactome.org) is a curated open source pathway database, that shows us a visualization of how molecules interact with each other.
+
+Go to the ``Analyze Data`` page and paste the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold ``padj < 0.01``. Run with default values.
+
+A list of pathways will be listed, along with some statistics.
+
+Select the ``O2/CO2 exchange in erythrocytes`` pathway, this will highlight it in the graphic representation. Click on the corresponding circle, this will give you the graphical representation of the reactions that take place this pathway.
+
+
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ipa.PNG" width="10%"></p>
+
+***
+
+## Pathway Analysis with Ingenuity
+
+The ``Pathway Analysis`` from [Ingenuity](https://www.qiagenbioinformatics.com/product-login/) is another
+alternative for functional analysis.
+
+Instructions will be given on site.
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/david.PNG" width="30%"></p>
+
+***
+## Functional annotation with DAVID
+
+[DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. Try the ``Functional Annotation``.
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/enrichr.PNG" width="30%"></p>
+
+***
+## Functional analysis with Enrichr
+
+[Enrichr](http://amp.pharm.mssm.edu/Enrichr/) is an interactive gene list enrichment analysis tool. It compiles
+the information from different sources (transcription, pathways, ontologies, etc ) and compared them to the list of genes we want to analyze using Fisher's exact test and correcting with the Benjamini-Hochberg procedure. The advantage of this tool is that you can have a general idea from different databases, a disadvantage is that you don't have all the capabilities from the original source. 
+
+Use the same list you have been using from ``VL_vs_Ctrl_DE.txt``, those that are significant using the threshold ``padj < 0.01``. In this case, you would need to convert the Ensemble identifiers into gene names. Use BioMart for this.
+Once you have the list, ran Enrichr. Look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
+
+
+### Well done! 
+
+***
+### Previous: [Home](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
+
+
