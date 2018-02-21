@@ -112,7 +112,7 @@ Now let's download the list as a table. Click on ``Reports -> Probe Group report
 
 >Q. What would be your top 10 gene candidates with tissue-specific methylation? How did you end up with such list, what was your filtering strategy?
 
-
+### Well done! now you have the general workflow to identify differentially methylated regions!
 ***
 ### Previous: [BSseq III: Extraction and filtering](https://github.com/bcfgothenburg/VT18/wiki/BSseq-III:-Extraction-and-filtering)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
