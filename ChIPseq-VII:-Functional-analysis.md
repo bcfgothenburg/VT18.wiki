@@ -19,6 +19,7 @@ Now that you have the targeted genes. Perform a functional analysis using any of
 
 >Q. What are your conclusions from this analysis? What kind of pathways are significant? Do these correspond to the function of CTCF?
 
+### Well done! now you have the general workflow to identify protein binding sites!
 ***
 
 ### Previous: [ChIPseq VI: Peak calling](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-VI:-Motif-analysis)
