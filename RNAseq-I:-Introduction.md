@@ -5,7 +5,7 @@
 You will start by assessing the quality of the sequencing data. Then you will perform a standard differential expression analysis
 as well as a pathway analysis.**
 
->Your task is to identify possible differentially expressed (DE) genes that are specific to individuals infected with visceral leishmaniasis (VL).<br><br> Write a report where you shortly describe the different steps taken to identify statistical significant DE genes and their functional analysis, include any details you may consider important. Incorporate relevant graphical representations and your overall conclusions.
+>Your task is to identify possible differentially expressed (DE) genes that are specific to individuals infected with visceral leishmaniasis (VL).<br><br> Write a report where you shortly describe the different steps taken to identify statistical significant DE genes, include any details you may consider important. Incorporate relevant graphical representations and your overall conclusions.
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report
 
 ***
