@@ -215,8 +215,10 @@ Now let's save our results to a text file. This file will used later on for the 
 write.table(res_sig_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 
+### Well done! now you have the general workflow to identify deferentially expressed genes!
+
 ***
 ### Next: [RNAseq IV: Functional analysis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-IV:-Functional-analysis)
-### Previous: [RNAseq II: QC and data preprocessing](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-II:-QC-and-data-preprocessing)
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
 
