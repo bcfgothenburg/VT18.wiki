@@ -7,7 +7,7 @@ Some exercises for the course:
   * [Alignment visualization](https://github.com/bcfgothenburg/VT18/wiki/Alignments) 
   * [Disease causing mutation in hypermethioninemia](https://github.com/bcfgothenburg/VT18/wiki/Exome-I:-Introduction) 
   * [Gene expression in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-I:-Introduction) 
-  * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/Function-I:-GO) 
+  * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/Function-I:-GO-and-Pathways) 
   * [Protein binding profiles of CTCF accross tissues](https://github.com/bcfgothenburg/VT18/wiki/Chipseq-I:-Introduction) 
   * [Methylation patterns in liver](https://github.com/bcfgothenburg/VT18/wiki/BSseq-I:-Introduction) 
  
