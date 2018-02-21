@@ -18,6 +18,7 @@ Load the following libraries:
 ```r
 library(DESeq2)
 library(pheatmap)
+library(biomaRt)
 ```
 Let's define the metadata for our samples, this will set the colors to be displayed in our graphs and define the grouping for the analysis:
 
@@ -109,7 +110,7 @@ Remember that since we are doing a lot of tests, as many as genes in our experim
 hist(res$padj, breaks=100, col="skyblue", border="slateblue", main="VL_vs_Ctrl", xlab="padj")
 
 # MA-plot
-plotMA(res, main="VL_vs_Ctrl", ylim=c(-5,5))
+plotMA(res, main="VL_vs_Ctrl", ylim=c(-8,8))
 ```
 
 >Q. What does the histogram tell you? What are the highest and lowest fold changes (approx) found in our dataset?
@@ -125,12 +126,6 @@ res <- res[ ! is.na(res$padj), ]
 ```
 
 >Q. How many genes were removed?
-
-Now let's save our results to a text file. This file will used later on for the the GO and pathway analyses:
-
-```r
-write.table(res, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
-```
 
 We can now explore our data a little bit more. We can focus on genes that are significant according to some criteria: false discovery rate (FDR) or log fold change. For example, we can filter the results so that 1% are expected to be false positives (genes with no actual difference in expression):
 
@@ -194,6 +189,31 @@ plotCounts(dds, gene="ENSG00000178752", intgroup="condition")
 
 >Q. Try to plot some other genes
 
+Adding different types of identifiers to our significant genes help us to use web-based tools, especially when they require a specific identifier (different to the ones we have for instance). You could do this directly at ``BioMart``'s webpage, but let's use ``R`` this time! 
+
+```r
+# specifying which BioMart database and dataset we want to use
+ensembl = useMart(biomart="ensembl",dataset="hsapiens_gene_ensembl")
+
+# acquiring the corresponding gene names
+getBM(attributes=c("ensembl_gene_id", "external_gene_name"), filters="ensembl_gene_id", values=rownames(res_sig), mart=ensembl) -> symbol
+rownames(symbol) <- symbol$ensembl_gene_id
+symbol <- symbol[-1]
+head(symbol)
+
+# adding the identifiers to our original data
+merge(as.data.frame(res_sig), symbol, by="row.names", all.x=TRUE) -> res_sig_ann
+head(res_sig_ann)
+```
+ 
+[Here](https://bioconductor.org/packages/release/bioc/vignettes/biomaRt/inst/doc/biomaRt.html) you can find more information on how to use the ``biomaRt`` package.
+
+
+Now let's save our results to a text file. This file will used later on for the the GO and pathway analyses:
+
+```r
+write.table(res_sig_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
+```
 
 ***
 ### Next: [RNAseq IV: Functional analysis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-IV:-Functional-analysis)
