@@ -218,7 +218,6 @@ write.table(res_sig_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRU
 ### Well done! now you have the general workflow to identify deferentially expressed genes!
 
 ***
-### Next: [RNAseq IV: Functional analysis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-IV:-Functional-analysis)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
 
