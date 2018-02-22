@@ -18,24 +18,19 @@ what are their functions and/or to which pathways they belong to, in other words
 [GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
 one single ranked list (ranked by p-value).
 
-For the ``two lists`` approach extract the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold ``padj < 0.05``. If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Paste your extracted `Ensemble IDs directly into the tool ``GOrilla``. 
+For the ``two lists`` approach extract the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold padj < &alpha;. If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Paste your extracted `Ensemble IDs directly into the tool ``GOrilla``. 
 
 As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
 
 You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
-
 Tick the option to display results with ``REViGO``.
 
-
-Try the following:
+Once you have understood the output, try the following:
 
   * Test to look at up-regulated and down-regulated genes separately and see if you get different results from comparing all significant genes together.
-
   * Test the single ranked list option.
 
-
-
-[REViGO](http://revigo.irb.hr/) is a tool that cluster and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
+[REViGO](http://revigo.irb.hr/) is a tool that clusters and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
 
 ***
 <p  align="center">
@@ -44,9 +39,14 @@ Try the following:
 ***
 ## GO enrichment analysis with PANTHER
 
-To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://geneontology.org/page/go-enrichment-analysis)
+To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://pantherdb.org/).
 
+Use your set of significant genes to explore:
 
+* Functional classification viewed in pie chart
+* Statistical overrepresentation test
+  * Explore different Annotation Data Sets
+  * Make sure to have a loot at the different visualizations when you use a PANTHER Annotation Data Set
 
 ***
 <p  align="center">
@@ -58,12 +58,9 @@ To find which GO terms are over-represented (or under-represented) in a gene set
 
 Besides the function of the genes, it is also important to place the important genes in a more biological context (aka. pathways). [REACTOME](https://reactome.org) is a curated open source pathway database, that shows us a visualization of how molecules interact with each other.
 
-Go to the ``Analyze Data`` page and paste the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold ``padj < 0.01``. Run with default values.
+Go to the ``Analyze Data`` page and paste your list of significant genes. Run with default values.
 
-A list of pathways will be listed, along with some statistics.
-
-Select the ``O2/CO2 exchange in erythrocytes`` pathway, this will highlight it in the graphic representation. Click on the corresponding circle, this will give you the graphical representation of the reactions that take place this pathway.
-
+Instructions will be given on site.
 
 
 ***
@@ -86,7 +83,9 @@ Instructions will be given on site.
 ***
 ## Functional annotation with DAVID
 
-[DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. Try the ``Functional Annotation``.
+[DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. 
+
+Use your significant genes and try the ``Functional Annotation``. Explore the different Annotation Summary Results.
 
 ***
 <p  align="center">
@@ -98,8 +97,7 @@ Instructions will be given on site.
 [Enrichr](http://amp.pharm.mssm.edu/Enrichr/) is an interactive gene list enrichment analysis tool. It compiles
 the information from different sources (transcription, pathways, ontologies, etc ) and compared them to the list of genes we want to analyze using Fisher's exact test and correcting with the Benjamini-Hochberg procedure. The advantage of this tool is that you can have a general idea from different databases, a disadvantage is that you don't have all the capabilities from the original source. 
 
-Use the same list you have been using from ``VL_vs_Ctrl_DE.txt``, those that are significant using the threshold ``padj < 0.01``. In this case, you would need to convert the Ensemble identifiers into gene names. Use BioMart for this.
-Once you have the list, ran Enrichr. Look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
+Use the same gene list you have been using. Run Enrichr and look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
 
 
 ### Well done! 
