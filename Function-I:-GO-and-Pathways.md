@@ -83,7 +83,7 @@ Instructions will be given on site.
 ***
 ## Functional annotation with DAVID
 
-[DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. 
+[DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. It provides a comprehensive set of functional annotation tools for any given gene list. you can identify enriched biological GO terms, visualize genes on BioCarta & KEGG pathway maps and convert gene identifiers from one type to another, among others.
 
 Use your significant genes and try the ``Functional Annotation``. Explore the different Annotation Summary Results.
 
