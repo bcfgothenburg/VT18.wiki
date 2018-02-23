@@ -193,17 +193,18 @@ Adding different types of identifiers to our significant genes help us to use we
 
 ```r
 # specifying which BioMart database and dataset we want to use
-ensembl = useMart(biomart="ensembl",dataset="hsapiens_gene_ensembl")
+ensembl <- useMart("ENSEMBL_MART_ENSEMBL")
+ensembl <- useDataset("hsapiens_gene_ensembl",mart = ensembl)
 
 # acquiring the corresponding gene names
-getBM(attributes=c("ensembl_gene_id", "external_gene_name"), filters="ensembl_gene_id", values=rownames(res_sig), mart=ensembl) -> symbol
+getBM(attributes=c("ensembl_gene_id", "external_gene_name"), filters="ensembl_gene_id", values=rownames(res), mart=ensembl) -> symbol
 rownames(symbol) <- symbol$ensembl_gene_id
 symbol <- symbol[-1]
 head(symbol)
 
 # adding the identifiers to our original data
-merge(as.data.frame(res_sig), symbol, by="row.names", all.x=TRUE) -> res_sig_ann
-head(res_sig_ann)
+merge(as.data.frame(res), symbol, by="row.names", all.x=TRUE) -> res_ann
+head(res_ann)
 ```
  
 [Here](https://bioconductor.org/packages/release/bioc/vignettes/biomaRt/inst/doc/biomaRt.html) you can find more information on how to use the ``biomaRt`` package.
@@ -212,7 +213,7 @@ head(res_sig_ann)
 Now let's save our results to a text file. This file will used later on for the the GO and pathway analyses:
 
 ```r
-write.table(res_sig_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
+write.table(res_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 
 ### Well done! now you have the general workflow to identify deferentially expressed genes!
