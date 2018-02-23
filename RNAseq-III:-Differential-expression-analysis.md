@@ -216,7 +216,7 @@ Now let's save our results to a text file. This file will used later on for the 
 write.table(res_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 
-### Well done! now you have the general workflow to identify deferentially expressed genes!
+### Well done! now you have the general workflow to identify differentially expressed genes!
 
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
