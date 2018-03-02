@@ -39,7 +39,9 @@ If we look at the conservation track.
 
 >Q2. What are the most conserved regions? What can you predict for regions that are strongly conserved across different organisms?
 
->Q3. Can you find any conserved regulatory elements?
+>Q3. Can you see any putative transcription factor binding site annotations from ENCODE?
+
+You can click on the tracks to get more detailed information. 
 
 As you may remember ``OMIM`` provides us with variants that are involved in disease. Zoom in on the second exon.
 
