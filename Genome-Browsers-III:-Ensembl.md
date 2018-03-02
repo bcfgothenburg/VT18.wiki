@@ -42,7 +42,7 @@ Click on the ``Gene`` tab at the top of the page then on ``Sequence`` to the lef
 
 Now choose the transcript ``F9-001``, click on it and then ``Exons`` to the left. Scroll down and check how the sequence has now been annotated for instance known variants. 
 
->Q8. There is one frameshift mutation, can you find at what genomic position in exon 2?
+>Q8. There is one frameshift mutation in exon 2, can you find its genomic position?
 
 Then click on ``Protein`` to the left. Scroll down.
 
@@ -57,8 +57,8 @@ Go to [BioMart](http://www.ensembl.org/biomart)
 
 First, let's identify the human coding genes that are related to coagulation. Select the following:
 
- * Database : Ensembl Genes 87
- * Dataset : Homo sapiens genes (GRCh38.p7)
+ * Database : Ensembl Genes 91
+ * Dataset : Homo sapiens genes (GRCh38.p10)
  
 On your left click on ``Filters``. Select only protein coding genes: ``Gene -> Gene type -> protein_coding``.
 And then under ``Gene Ontology`` select ``GO Term Name`` and type ``coagulation``, this will restrict
