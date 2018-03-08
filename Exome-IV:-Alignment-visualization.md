@@ -13,8 +13,7 @@ In the viewer go to ``File -> Load from file`` and choose ``AS_1.sort.mkdup.bam`
 
 Zoom in to see the alignments.
 
-By right clicking you will find different options. Try the following and understand
-what the different coloring means:
+As a reminder, try the following display schemes:
 
 ```
 - Color alignment by: 
@@ -25,10 +24,7 @@ what the different coloring means:
 - View as pairs
 ```
 
->Q. Are you able to identify any SNPs? How are deletions/insertions depicted?
-
-As you have noted, you need to zoom in quite a bit in order to see any alignment/coverage. To 
-overcome this, let's generate a coverage track. Go to ``Tools -> Run igvtools``, select ``count``.
+Generate a coverage track. Go to ``Tools -> Run igvtools``, select ``count``.
 Then select ``AS_1.sort.mkdup.bam`` and click ``Run``. This will create a ``tdf`` file, a pre-processed 
 file for faster display.
  
@@ -36,9 +32,6 @@ Load ``AS_1.sort.mkdup.bam.tdf`` once you have it. Now if you zoom out, you will
 
 You can also ``right-click`` on the ``RefSeq Genes`` track, and select ``Expanded``. This will 
 let you see the different splice variants.
-
->Q. Can you find splice variants that are not targeted? Are microRNAs or other non-coding
-RNAs targeted?
 
 Load ``AS_2.sort.mkdup.bam.tdf`` and ``AS_ctrl.sort.mkdup.bam.tdf``
 
