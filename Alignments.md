@@ -77,10 +77,6 @@ Adjust the height for the ``tdf`` tracks, this is useful when you want to compar
 
 >Q. Are there genes targeted in the exome data that are not expressed? What about expressed regions not covered by the exome data?
 
-Now that you know the differences between DNA and RNA sequencing. Toggle the color of the alignment between ``read strand`` and ``first-of-pair strand`` and focus on ``Ctrl1.sort.bam``
-
->Q. How can you explain the different coloring?
-
 ### Good luck!
  
 ***
