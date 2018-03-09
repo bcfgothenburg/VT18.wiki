@@ -193,8 +193,8 @@ Adding different types of identifiers to our significant genes help us to use we
 
 ```r
 # specifying which BioMart database and dataset we want to use
-ensembl <- useMart("ENSEMBL_MART_ENSEMBL")
-ensembl <- useDataset("hsapiens_gene_ensembl",mart = ensembl)
+ensembl = userMart("ensembl")
+ensembl = useDataset("hsapiens_gene_ensembl",mart = ensembl)
 
 # acquiring the corresponding gene names
 getBM(attributes=c("ensembl_gene_id", "external_gene_name"), filters="ensembl_gene_id", values=rownames(res), mart=ensembl) -> symbol
