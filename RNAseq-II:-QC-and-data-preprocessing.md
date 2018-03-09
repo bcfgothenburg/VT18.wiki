@@ -72,10 +72,10 @@ Open ``IGV`` and load the following files, select a sample and a control:
 |Sample tdf        | VLX.sort.bam.tdf   |
 |Control tdf       | CtrlX.sort.bam.tdf |
 	
-Right-click in the ``Anotation track`` to see all known/annotated splice forms.
+Right-click in the ``Annotation track`` to see all known/annotated splice forms.
 Try the ``view-as-pairs`` option.
 
->Q. Are the benefits using a “splice-junction-aware” aligner such as STAR visible? How many transcript isoforms are known (in RefSeq) for the BRCA1 gene? Do all of them appear to be expressed in this sample? 
+>Q. Are the benefits using a “splice-junction-aware” aligner such as STAR visible? How many transcript isoforms are known (in RefSeq) for the BRCA1 gene? Do all of them seem to be expressed in this sample? 
 
 Color the alignment by ``First of pair strand``
 
