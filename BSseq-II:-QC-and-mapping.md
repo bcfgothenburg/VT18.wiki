@@ -26,7 +26,7 @@ multiqc .
 
 Open ``multiqc_report_trim.html``.
 
->Q. Did the quality of the samples improve? How many samples did you filter away? You may open the ``XXX_trimming_report.txt`` files to accurately answer this.
+>Q. Did the quality of the samples improve? How many reads where trimmed? You may want to open the ``XXX_trimming_report.txt`` files to accurately answer this.
 
 ## Genome preparation (Bismark)
 
@@ -65,11 +65,13 @@ multiqc .
 
 Open ``multiqc_report_alignment.html``.
 
->Q. How does the mapping look like? Are there any duplicates? 
+>Q. Are there any duplicates? What does it mean that the alignment is stranded?
 
 Open ``IGV`` and load one of the ``deduplicated bam`` files. Inspect the alignment. 
 
 >Q. What are the differences with respect to alignments to exome or RNAseq? 
+
+Now try coloring the alignment with the bisulfite mode. [Here](https://software.broadinstitute.org/software/igv/interpreting_bisulfite_mode) you can find some information on how to interpret the coloring.
 
 Look for regions with coverage and make a note since this could be probable methylated sites.
 
