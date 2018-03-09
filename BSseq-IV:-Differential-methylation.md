@@ -37,7 +37,7 @@ Set the following (check that the numbering below matches your data, if not, cha
  
 Then click on ``Import``.
 
-If you click ``Data Sets`` in the ``Data View`` section, you sill see the imported files.
+If you click ``Data Sets`` in the ``Data View`` section, you will see the imported files.
 
 ## Defining  replicate sets
 
@@ -97,12 +97,12 @@ then ``Run Filter -> OK -> Close``.
 
 
 To identify statistically significant differences in methylation, select the filtered probes from 
-the ``Probe Lists``. Click on ``Filtering -> Filter by Statistical Test -> Replicate set Stats``. Then select ``blood`` and 
+the ``Probe Lists``. Click on ``Filtering -> Filter by Statistical Test -> Continuous values statistics -> Replicated data -> Replicate set Stats (t-test/ANOVA)``. Then select ``blood`` and 
 ``liver`` and set the pvalue cutoff to 0.01 and ``Run Filter -> OK -> Close``
 
 >Q. How many probes do you have now? 
 
-Plot this probes.
+Plot these probes.
 
 >Q. Are there any indications that there are genes with tissue specific methylation? why is this different from the previous set of plots?
 
@@ -110,7 +110,8 @@ Inspect some of the regions.
 
 Now let's download the list as a table. Click on ``Reports -> Probe Group report -> select  "all overlapping"  "CDS" -> OK -> Save ``
 
->Q. What would be your top 10 gene candidates with tissue-specific methylation? How did you end up with such list, what was your filtering strategy?
+>Q. What would be your top 10 gene candidates with tissue-specific methylation? 
+
 
 ### Well done! now you have the general workflow to identify differentially methylated regions!
 ***
