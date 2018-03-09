@@ -47,7 +47,7 @@ bismark2report \
    --splitting_report B03_R1_trimmed.fq.gz_bismark_bt2.deduplicated.sort.bam_splitting_report.txt \
    --mbias_report B03_R1_trimmed.fq.gz_bismark_bt2.deduplicated.sort.M-bias.txt 
 ```
-B03_R1_trimmed.fq.gz_bismark_bt2_SE_report.html
+
 
 Open the ``XXX_R1_trimmed.fq.gz_bismark_bt2_SE_report.html`` files and compare them to the previous report.
 
