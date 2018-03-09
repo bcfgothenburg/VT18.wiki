@@ -20,9 +20,9 @@ There are several files created:
 |bedgraph| methylation call with its Methylation percentage|
 |cov| methylation call with methylated and unmethylated counts|
 
-Open one of the ``CpG_OB_XXX_R1_trimmed.fq.gz_bismark_bt2.deduplicated.sort.txt`` files. [Here](https://rawgit.com/FelixKrueger/Bismark/master/Docs/Bismark_User_Guide.html#appendix-iii-bismark-methylation-extractor) you can find information about the columns.
+Open one of the ``CpG_OB_XXX_R1_trimmed.fq.gz_bismark_bt2.deduplicated.sort.txt`` files. [Here](https://rawgit.com/FelixKrueger/Bismark/master/Docs/Bismark_User_Guide.html) you can find information about the columns.
 
->Q. Just by eye, which context seems to be more abundant? Does it make sense according to the type of experiment?
+>Q. Just by eye, which context seems to be more abundant?
 
 Now open the ``cov`` file from the same sample you chose: ``CpG_OB_XXX_R1_trimmed.fq.gz_bismark_bt2.deduplicated.sort.txt.gz.bismark.cov``
 
