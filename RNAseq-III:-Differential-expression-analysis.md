@@ -193,7 +193,7 @@ Adding different types of identifiers to our significant genes help us to use we
 
 ```r
 # specifying which BioMart database and dataset we want to use
-ensembl = userMart("ensembl")
+ensembl = useMart("ensembl")
 ensembl = useDataset("hsapiens_gene_ensembl",mart = ensembl)
 
 # acquiring the corresponding gene names
