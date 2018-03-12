@@ -23,32 +23,6 @@ Inspect the enrichment plots (``*fingerprint.pdf``). [Here](https://github.com/f
 
 >Q. Can you tell which samples are ChIP and which are input? Are the cumulative enrichment plots in agreement with the cross-correlation metrics computed earlier?
 
-## Sample correlation (deepTools)
-
-In this method the genome is divided into bins of specified size 
-and reads mapped to each bin are counted; 
-the resulting signal profiles are used to cluster libraries to identify groups of similar signal profile. For this we use``multiBamSummary `` and ``plotCorrelation`` from [deepTools](https://deeptools.github.io/):
-
-```
-python multiBamSummary bins \
-   --bamfiles Forebrain_1.rmdup.wo_black.sort.bam Forebrain_2.rmdup.wo_black.sort.bam Forebrain_ctrl.rmdup.wo_black.sort.bam Heart_1.rmdup.wo_black.sort.bam Heart_2.rmdup.wo_black.sort.bam Heart_ctrl.rmdup.wo_black.sort.bam Hindbrain_1.rmdup.wo_black.sort.bam Hindbrain_2.rmdup.wo_black.sort.bam Hindbrain_ctrl.rmdup.wo_black.sort.bam Intestine_1.rmdup.wo_black.sort.bam Intestine_2.rmdup.wo_black.sort.bam Intestine_ctrl.rmdup.wo_black.sort.bam Kidney_1.rmdup.wo_black.sort.bam Kidney_2.rmdup.wo_black.sort.bam Kidney_ctrl.rmdup.wo_black.sort.bam Liver_1.rmdup.wo_black.sort.bam Liver_2.rmdup.wo_black.sort.bam Liver_ctrl.rmdup.wo_black.sort.bam Lung_1.rmdup.wo_black.sort.bam Lung_2.rmdup.wo_black.sort.bam Lung_ctrl.rmdup.wo_black.sort.bam Midbrain_1.rmdup.wo_black.sort.bam Midbrain_2.rmdup.wo_black.sort.bam Midbrain_ctrl.rmdup.wo_black.sort.bam 	Stomach_1.rmdup.wo_black.sort.bam Stomach_2.rmdup.sort.wo_black.bam Stomach_ctrl.rmdup.wo_black.sort.bam \
-   --outFileName all_CTCF.npz \
-   --extendReads=110 \
-   --labels Forebrain_1 Forebrain_2 Forebrain_ctrl Heart_1 Heart_2 Heart_ctrl Hindbrain_1 Hindbrain_2 Hindbrain_ctrl Intestine_1 Intestine_2 Intestine_ctrl Kidney_1 Kidney_2 Kidney_ctrl Liver_1 Liver_2 Liver_ctrl Lung_1 Lung_2 Lung_ctrl Midbrain_1 Midbrain_2 Midbrain_ctrl Stomach_1 Stomach_2 Stomach_ctrl 
-
-python plotCorrelation \
-   --corData all_CTCF.npz \
-   --plotFile all_CTCF.correlation_bin.pdf \
-   --outFileCorMatrix all_CTCF.correlation_bin_matrix.txt \
-   --whatToPlot heatmap \
-   --corMethod spearman
-```
-
-Have a look at ``all_CTCF.correlation_bin.pdf``
-
->Q. Describe the clustering of the samples
-
-
 ## Coverage distribution (deepTools)
 
 We can also inspect the distribution of the reads within specific regions, such as over a set of genes (``scale-regions``), where all regions are scales to the same size around genes or relative to a point (``referece-point``), like around specific transcription start sites (TSS). 
