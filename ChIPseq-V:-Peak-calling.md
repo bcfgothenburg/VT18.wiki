@@ -9,9 +9,7 @@ Now that we know we have a good ChIP-Seq experiment. The next step is to identif
 (transcript signals for example) as well as broad peak calling (like histone modifications).
 
 There are 2 trends on peak calling, one pools the different replicates and calls the peaks; and the second calls the peaks in each replicate and then
-the focus is on common called peaks. Which one is better? 
-
-Let's first call the peaks in the pooled approach:
+the focus is on common called peaks. Here we will focus on the pooled approach:
 
 ```
 macs2 callpeak \
@@ -27,52 +25,6 @@ There are different files generated, among them an excel table. Open ``XXX.macs2
 
 Make a note of the number of peaks called.
 
-Now, let's call the peaks for each replicate:
-
-```
-macs2 callpeak \
-   -c Forebrain_ctrl.rmdup.wo_black.bam \
-   -t Forebrain_1.rmdup.wo_black.bam \
-   -f BAM \
-   -g hs \
-   -n Forebrain_1.macs2 \
-   -q 0.01
-
-macs2 callpeak \
-   -c Forebrain_ctrl.rmdup.wo_black.bam \
-   -t Forebrain_2.rmdup.wo_black.bam \
-   -f BAM \
-   -g hs \
-   -n Forebrain_2.macs2 \
-   -q 0.01
-```
-
-Then we get the regions shared between replicates. For this we will be using [bedops](http://bedops.readthedocs.io/en/latest/index.html), another open source toolkit for analysis and 
-management of genomic data:
-
-```
-bedops --intersect \
-   Forebrain_1.macs2_peaks.narrowPeak Forebrain_2.macs2_peaks.narrowPeak \
-   > Forebrain.macs2_peaks.narrowPeak.intersect.bed
-```
-
-And we add the information of the individual peaks with ``intersetBed`` from [Bedtools](http://bedtools.readthedocs.io/en/latest/), so we can filter the peaks later on using pvalues and fold changes. Beware there are more specific strategies to merge pvalues:
-
-```
-intersectBed  -a Forebrain.macs2_peaks.narrowPeak.intersect.bed  -b Forebrain_1.macs2_peaks.narrowPeak  -wao -r -f 0.5 > a
-intersectBed  -a Forebrain.macs2_peaks.narrowPeak.intersect.bed  -b Forebrain_2.macs2_peaks.narrowPeak  -wao -r -f 0.5 > b
-paste a b | cut -f4,5,6,15,16,17,18,19,20 --complement Forebrain.macs2_peaks.merged.bed
-```
-
-	
-Open the merged file ``XXX.macs2_peaks.merged.bed``. Make a note of the number of peaks called. 
-
->Q. Are the same amount of peaks called by both approaches?
-
-Try to compare some of the peaks. You can have a look at the top peaks: those with the lowest pvalue, or those with highest fold change. 
-
->Q. Are the same peaks called by both approaches? Which method do you think would be the best to use? Why?
-
 ## Visualization (IGV)
 
 Load the following alignment and peak files
@@ -85,8 +37,6 @@ Load the following alignment and peak files
 | replicate 1 tdf | XXX_1.rmdup.wo_black.tdf |
 | replicate 2 tdf | XXX_2.rmdup.wo_black.tdf |
 | control tdf | XXX_ctrl.rmdup.wo_black.tdf |
-| replicate 1 peaks | XXX_1.macs2_peaks.narrowPeak |
-| replicate 2 peaks | XXX_2.macs2_peaks.narrowPeak |
 | pooled peaks | XXX.macs2_peaks.narrowPeak |
 
 Inspect a couple of top peaks and bottom peaks (pvalue based)
@@ -94,8 +44,6 @@ Inspect a couple of top peaks and bottom peaks (pvalue based)
 >Q. How does the read distribution look like? any similarities with other sequencing applications? How does the control differ form the replicates? How does the top peaks differ from the bottom peaks?
 
 ## Peak correlation (deepTools)
-
-For the rest of the analysis we will use the individual peak calls.
 
 It is important to assess similarity of binding profiles between samples, but now based on the regions identified as binding sites. First we identify all the peak positions across tissues:
 
