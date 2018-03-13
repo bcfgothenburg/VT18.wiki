@@ -8,7 +8,7 @@ Now that we know we have a good ChIP-Seq experiment. The next step is to identif
 [MACS](https://github.com/taoliu/MACS) is one of many algorithms that identifies transcript binding sites. It manages regular peak calling 
 (transcript signals for example) as well as broad peak calling (like histone modifications).
 
-There are 2 trends on peak calling, one pools the different replicates and calls the peaks; and the second calls the peaks in each replicate and then
+There are two trends on peak calling, one pools the different replicates and calls the peaks; and the second calls the peaks in each replicate and then
 the focus is on common called peaks. Here we will focus on the pooled approach:
 
 ```
@@ -39,9 +39,9 @@ Load the following alignment and peak files
 | control tdf | XXX_ctrl.rmdup.wo_black.tdf |
 | pooled peaks | XXX.macs2_peaks.narrowPeak |
 
-Inspect a couple of top peaks and bottom peaks (pvalue based)
+Inspect a couple of peaks
 
->Q. How does the read distribution look like? any similarities with other sequencing applications? How does the control differ form the replicates? How does the top peaks differ from the bottom peaks?
+>Q. How does the read distribution look like? How does the control differ from the replicates? 
 
 ## Peak correlation (deepTools)
 
@@ -49,28 +49,28 @@ It is important to assess similarity of binding profiles between samples, but no
 
 ```
 bedops --merge \
-   Forebrain.macs2_peaks.narrowPeak.intersect.bed Intestine.macs2_peaks.narrowPeak.intersect.bed Lung.macs2_peaks.narrowPeak.intersect.bed Heart.macs2_peaks.narrowPeak.intersect.bed Kidney.macs2_peaks.narrowPeak.intersect.bed Midbrain.macs2_peaks.narrowPeak.intersect.bed Hindbrain.macs2_peaks.narrowPeak.intersect.bed Liver.macs2_peaks.narrowPeak.intersect.bed Stomach.macs2_peaks.narrowPeak.intersect.bed \
-   > CTCF.intersect.peaks.bed 
+   Forebrain.macs2_peaks.narrowPeak.bed Intestine.macs2_peaks.narrowPeak.bed Lung.macs2_peaks.narrowPeak.bed Heart.macs2_peaks.narrowPeak.bed Kidney.macs2_peaks.narrowPeak.bed Midbrain.macs2_peaks.narrowPeak.bed Hindbrain.macs2_peaks.narrowPeak.bed Liver.macs2_peaks.narrowPeak.bed Stomach.macs2_peaks.narrowPeak.bed \
+   > CTCF_pool.peaks.bed 
 ```
 
 Then, using ``deepTools`` we extract the coverage of the peaks per sample and plot their correlation:
 
 ```
 multiBamSummary BED-file \
-   --BED CTCF.intersect.peaks.bed \
+   --BED CTCF_pool.peaks.bed \
    --bamfiles Forebrain_1.rmdup.wo_black.bam \
    Forebrain_2.rmdup.wo_black.bam Forebrain_ctrl.rmdup.wo_black.bam Heart_1.rmdup.wo_black.bam Heart_2.rmdup.wo_black.bam Heart_ctrl.rmdup.wo_black.bam Hindbrain_1.rmdup.wo_black.bam Hindbrain_2.rmdup.wo_black.bam Hindbrain_ctrl.rmdup.wo_black.bam Intestine_1.rmdup.wo_black.bam Intestine_2.rmdup.wo_black.bam Intestine_ctrl.rmdup.wo_black.bam Kidney_1.rmdup.wo_black.bam Kidney_2.rmdup.wo_black.bam Kidney_ctrl.rmdup.wo_black.bam Liver_1.rmdup.wo_black.bam Liver_2.rmdup.wo_black.bam Liver_ctrl.rmdup.wo_black.bam Lung_1.rmdup.wo_black.bam Lung_2.rmdup.wo_black.bam Lung_ctrl.rmdup.wo_black.bam Midbrain_1.rmdup.wo_black.bam Midbrain_2.rmdup.wo_black.bam Midbrain_ctrl.rmdup.wo_black.bam Stomach_1.rmdup.wo_black.bam 	Stomach_2.rmdup.wo_black.bam Stomach_ctrl.rmdup.wo_black.bam \
-   --outFileName CTCF_intersect.npz \
+   --outFileName CTCF_pool.npz \
    --extendReads=110 \
    --labels Forebrain_1 Forebrain_2 Forebrain_ctrl Heart_1 Heart_2 Heart_ctrl Hindbrain_1 Hindbrain_2 Hindbrain_ctrl Intestine_1 Intestine_2 Intestine_ctrl Kidney_1 Kidney_2 Kidney_ctrl Liver_1 Liver_2 Liver_ctrl Lung_1 Lung_2 Lung_ctrl Midbrain_1 Midbrain_2 Midbrain_ctrl Stomach_1 Stomach_2 Stomach_ctrl 
 
 plotCorrelation \
-   --corData CTCF_intersect.npz \
-   --plotFile CTCF_ind.correlation.pdf \
-   --outFileCorMatrix CTCF_ind.correlation_matrix.txt \
+   --corData CTCF_pool.npz \
+   --plotFile CTCF_pool.correlation.pdf \
+   --outFileCorMatrix CTCF_pool.correlation_matrix.txt \
    --whatToPlot heatmap \
    --corMethod spearman  \
-   --plotTitle  CTCF_ind
+   --plotTitle  CTCF_pool
 ```
 
 Open the ``CTCF_ind.correlation.pdf`` plot.
@@ -84,19 +84,22 @@ Now we can inspect the coverage distribution focusing only on the peaks:
 
 ```
 computeMatrix scale-regions \
-   -S Forebrain_1.rmdup.wo_black.bw \
+   -S Forebrain_1.rmdup.wo_black.bw Forebrain_2.rmdup.wo_black.bw\
    -b 2000 \
    -a 2000 \
-   --outFileName Forebrain_1.rmdup.wo_black.peak.dat \
+   --outFileName Forebrain.rmdup.wo_black.peak.dat \
    --sortRegions=descend \
    --sortUsing=mean \
-   -R Forebrain.macs2_peaks.narrowPeak.intersect.bed 
+   -R Forebrain.macs2_peaks.narrowPeak.bed 
 
 plotHeatmap \
-   --matrixFile Forebrain_1.rmdup.wo_black.peak.dat \
-   --outFileName Forebrain_1.rmdup.wo_black.peak.pdf \
+   --matrixFile Forebrain.rmdup.wo_black.peak.dat \
+   --outFileName Forebrain.rmdup.wo_black.peak.pdf \
    --sortRegions descend \
-   --sortUsing mean
+   --sortUsing mean \
+   --regionsLabel peak \
+   --startLabel "Start" \
+   --endLabel "End"
 ```
 
 Open the ``XXX.rmdup.wo_black.peak.pdf`` files.
