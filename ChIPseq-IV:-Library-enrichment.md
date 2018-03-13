@@ -15,7 +15,7 @@ python plotFingerprint \
    --extendReads 110 \
    --binSize=10000 \
    --plotFile Forebrain.fingerprint.pdf \
-   --labels Forebrain_ctrl Forebrain_1 Fo_2 \
+   --labels Forebrain_ctrl Forebrain_1 Forebrain_2 \
    --plotTitle Forebrain.rmdup.wo_black
 ```
 
@@ -25,7 +25,7 @@ Inspect the enrichment plots (``*fingerprint.pdf``). [Here](https://github.com/f
 
 ## Coverage distribution (deepTools)
 
-We can also inspect the distribution of the reads within specific regions, such as over a set of genes (``scale-regions``), where all regions are scales to the same size around genes or relative to a point (``referece-point``), like around specific transcription start sites (TSS). 
+We can also inspect the distribution of the reads within specific regions, such as over a set of genes (``scale-regions``), where all regions are scaled to the same size around genes or relative to a point (``referece-point``), like around specific transcription start sites (TSS). 
 First we use ``bamCompare`` to calculate the normalized coverage of our samples, and then we use ``computeMatrix`` followed by ``plotHeatmap`` to visualize the coverage distribution:
 
 ```
@@ -35,9 +35,9 @@ bamCompare
    -o Forebrain_1.rmdup.wo_black.bw \
    --normalizeTo1x
 
-computeMatrix computeMatrix scale-regions \
+computeMatrix scale-regions \
    -S Forebrain_1.rmdup.wo_black.bw  \
-   -R genes_mm10.txt \
+   -R genes_mm10.bed \
    -b 2000 \
    -a 2000 \
    --outFileName Forebrain_1.rmdup.wo_black.gene.dat \
@@ -46,7 +46,7 @@ computeMatrix computeMatrix scale-regions \
 
 computeMatrix reference-point \
    -S Forebrain_1.rmdup.wo_black.bw \
-   -R TSS_mm10_refseq.txt \
+   -R TSS_mm10_refseq.bed \
    -b 2000 \
    -a 2000 \
    --outFileName Forebrain_1.rmdup.wo_black.TSS.dat \
@@ -58,13 +58,18 @@ plotHeatmap \
    --matrixFile Forebrain_1.rmdup.wo_black.TSS.dat \
    --outFileName Forebrain_1.rmdup.wo_black.TSS.pdf \
    --sortRegions descend \
-   --sortUsing mean
+   --sortUsing mean \
+   --regionsLabel gene \
+   --startLabel "Start" \
+   --endLabel "End"
 
 plotHeatmap \
    --matrixFile Forebrain_ctrl.rmdup.wo_black.gene.dat \
    --outFileName Forebrain_ctrl.rmdup.wo_black.gene.pdf \
    --sortRegions descend \
-   --sortUsing mean
+   --sortUsing mean \
+   --regionsLabel promoter
+
 ```
 
 Open ``XXX.rmdup.wo_black.gene.pdf`` and ``XXX.rmdup.wo_black.TSS.pdf``. [Here](http://deeptools.readthedocs.io/en/latest/content/tools/computeMatrix.html#details) you can read on how to interpret the graphs.
