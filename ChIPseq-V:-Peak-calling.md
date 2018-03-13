@@ -104,5 +104,5 @@ Open the ``XXX.rmdup.wo_black.peak.pdf`` files.
 >Q. What differences can you see in comparison to the previous plots
 	
 ***
-### Next: [ChIPseq VI: Motif analysis](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-VI:-Motif-analysis)
+### Next: [ChIPseq VII: Functional analysis](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-VII:-Functional-analysis)
 ### Previous: [ChIPseq IV: Library enrichment](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-IV:-Library-enrichment)
