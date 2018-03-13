@@ -26,8 +26,5 @@ Now that you have the targeted genes. Perform a functional analysis using any of
 ### Well done! now you have the general workflow to identify protein binding sites!
 
 ***
-Feel free to test the motif analysis if you have time or are curious
-### [ChIPseq VI: Motif analysis](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-VI:-Motif-analysis)
-***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
