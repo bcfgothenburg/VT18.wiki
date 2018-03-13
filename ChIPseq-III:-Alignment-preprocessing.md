@@ -11,7 +11,7 @@ Preprocessing of the initial alignment is an important step to assure the qualit
 * And finally sort, index and create some stats of the finals alignments with [samtools](http://samtools.sourceforge.net/)
 
 
-The CMDs for these steps are::
+The CMDs for these steps are:
 
 ```
 picard MarkDuplicates \
@@ -35,7 +35,7 @@ multiqc .
 
 Open ``multiqc_report_mkdup_bam.html`` and compare it with the report from the raw data
 
->Q. Do you see any differences? How many duplicates are filtered out? Were there many reads removed due to the blacklisted regions?
+>Q. How many duplicates are there in the samples?
 
 ***
 ### Next: [ChIPseq IV: Library enrichment](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-IV:-Library-enrichment)
