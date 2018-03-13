@@ -5,7 +5,7 @@ Preprocessing of the initial alignment is an important step to assure the qualit
 
 * Remove duplicates with [Picard](https://broadinstitute.github.io/picard/command-line-overview.html) tools
 
-* Remove regions that produce artifact signals such as such as centromeres, telomeres and satellite repeats (aka [blacklists](https://sites.google.com/site/anshulkundaje/projects/blacklists)) using
+* Remove regions that produce artifact signals such as centromeres, telomeres and satellite repeats (aka [blacklists](https://sites.google.com/site/anshulkundaje/projects/blacklists)) using
    ``bamutils`` from [NGSUtils](http://ngsutils.org/),  a suite of software tools for working with next-generation sequencing datasets.
 
 * And finally sort, index and create some stats of the finals alignments with [samtools](http://samtools.sourceforge.net/)
