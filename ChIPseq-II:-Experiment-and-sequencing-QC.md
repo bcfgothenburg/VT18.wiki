@@ -52,7 +52,7 @@ Have a look at ``all_samples_xcor.txt``, this file contain different metrics. Co
 | **COL10** | **Relative strand cross-correlation coefficient** | **RSC = (COL4 - COL8) / (COL6 - COL8)** |
 | **COL11** | **Quality tag based on thresholded RSC** | **codes: -2:veryLow; -1:Low; 0:Medium; 1:High; 2:veryHigh** |
 
-Open the cross-correlation plots (``*.xcor.pdf``). These are generated with the information in the ``all_samples_xcor.txt`` file. Somehow easier to look at.
+Open the cross-correlation plots (``XXX.xcor.pdf``). These are generated with the information in the ``all_samples_xcor.txt`` file. Somehow easier to look at.
 
 >Q. With this data at hand, what are your conclusions on the ChIP-seq experiment? Did it work for all samples?.
 
