@@ -79,6 +79,5 @@ you may want to load ``AS_2.gatk.raw.flag.vcf``, ``AS_ctrl.gatk.raw.flag.vcf``, 
 ### Well done! now you have the general workflow to identify disease causing mutations!
 
 ***
-### Next: [Exome VII: Ingenuity Variant Analysis](https://github.com/bcfgothenburg/VT18/wiki/Exome-VII:-Ingenuity-Variant-Analysis)
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 ### Previous: [Exome V: Variant calling](https://github.com/bcfgothenburg/VT18/wiki/Exome-V:-Variant-calling)
-
