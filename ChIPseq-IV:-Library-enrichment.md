@@ -19,7 +19,7 @@ python plotFingerprint \
    --plotTitle Forebrain.rmdup.wo_black
 ```
 
-Inspect the enrichment plots (``*fingerprint.pdf``). [Here](https://github.com/fidelram/deepTools/wiki/QC#bamFingerprint) you can find some help to interpret the graphs.
+Inspect the enrichment plot (``XXX.fingerprint.pdf``). [Here](https://github.com/fidelram/deepTools/wiki/QC#bamFingerprint) you can find some help to interpret the graphs.
 
 >Q. Can you tell which samples are ChIP and which are input? Are the cumulative enrichment plots in agreement with the cross-correlation metrics computed earlier?
 
