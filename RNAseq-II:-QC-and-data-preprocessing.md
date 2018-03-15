@@ -25,12 +25,13 @@ possible adapters left, etc. [Trim Galore!](http://www.bioinformatics.babraham.a
 offers both quality and adapter trimming as well as quality control:
 
 ```
-trim_galore --paired Ctrl1_1.fastq Ctrl1_2.fastq
+trim_galore --paired --fastqc Ctrl1_1.fastq Ctrl1_2.fastq
+multiqc .
 ```
 
-Unfortunately there is still no module in ``MultiQC`` that could help us to gather all the files from ``Trim Galore!``, so let's have a look a the original output file. Open ``Ctrl1_1.fastq_trimming_report.txt`` and ``Ctrl1_2.fastq_trimming_report.txt``
+Have a look at ``multiqc_report_trimgalore.html`` report.
 
->Q. How many reads were filtered?  What would happen if after trimming the length of the read is 19 nts? If Read1 is below the quality threshold and Read2 is ok, what happens with Read2?
+>Q. How many reads were trimmed? If you didn't use the Universal Illumina adapter, how would you specify your adapter in the command line above? _Hint: Look in the manual page for TrimGalore!_
 
 ## Mapping (STAR, samtools, MultiQC)
 	
@@ -93,7 +94,7 @@ Zoom in one of these genes. <br>On the tool bar, find and click the ``Define a R
 
 ## Gene quantification (HTSeq)
 
-Counting reads that map to a gene may sound trivial. [HTseq](www-huber.embl.de/users/anders/HTSeq/doc/overview.html), a python package that help us to process data from high-throughput sequencing assays, has a nice [figure](http://www-huber.embl.de/HTSeq/doc/count.html) illustrating different cases. 
+Counting reads that map to a gene may sound trivial. [HTseq](http://htseq.readthedocs.io/en/master/count.html), a python package that help us to process data from high-throughput sequencing assays, has a nice [figure](http://www-huber.embl.de/HTSeq/doc/count.html) illustrating different cases. 
 
 >Q. Would you prefer any of the 3 modes (union, intersection_strict, intersection_nonempty) as counting strategy? Why?
 
