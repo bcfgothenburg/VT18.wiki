@@ -129,7 +129,7 @@ res <- res[ ! is.na(res$padj), ]
 
 We can now explore our data a little bit more. We can focus on genes that are significant according to some criteria: false discovery rate (FDR) or log fold change. For example, we can filter the results so that 1% are expected to be false positives (genes with no actual difference in expression):
 
-```
+```r
 res_sig <- res[ which(res$padj < 0.01), ]
 res_sig
 ```
@@ -163,7 +163,7 @@ pheatmap(sig2heatmap_Mean, main="VL_vs_Ctrl Significant DE genes (0.01)", annota
 
 You can of course plot the top 20 most significant genes:
 
-```
+```r
 # Selecting the top 20 genes based on adjusted pvalue
 res_top <-res_sig[order(res_sig$padj),][1:top,]
 
