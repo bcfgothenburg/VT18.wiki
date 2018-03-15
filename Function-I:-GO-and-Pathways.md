@@ -129,17 +129,6 @@ Click at Help and Manual.
 > Q. Do you find any enriched KEGG pathway for disease?<br>
 > Q. If so click on link to KEGG pathway. What is the disease and what genes were in your list? (blinking red) <br>
 ***
-<p  align="center">
-<img src="https://github.com/bcfgothenburg/VT18/blob/master/enrichr.PNG" width="30%"></p>
-
-***
-## Functional analysis with Enrichr
-
-[Enrichr](http://amp.pharm.mssm.edu/Enrichr/) is an interactive gene list enrichment analysis tool. It compiles
-the information from different sources (transcription, pathways, ontologies, etc ) and compared them to the list of genes we want to analyze using Fisher's exact test and correcting with the Benjamini-Hochberg procedure. The advantage of this tool is that you can have a general idea from different databases, a disadvantage is that you don't have all the capabilities from the original source. 
-
-Use the same gene list you have been using. Run Enrichr and look under ``Pathways`` and ``Ontologies``. Explore the output formats (bargraphs, tables, grids, networks and clustergrams).
-
 
 ### Well done! 
 
