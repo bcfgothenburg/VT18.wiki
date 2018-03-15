@@ -6,9 +6,21 @@ what are their functions and/or to which pathways they belong to, in other words
 
 >Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. The immune system is complex and it is a difficult task to interpret the results even for an expert. But we encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. You might consider that gene expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage.
 
->>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed
+>>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed. For your report you are welcome to try other options.
 
-First take your genelist and sort it according to adjusted p-value. 
+## Investigate Protein Interaction
+First take your genelist and sort it according to adjusted p-value.
+> Q. What is the name of the most significant gene?
+
+> Q. What is the name of the most upregulated gene that is also significant? (p-value < 0.01)
+
+> Q. Find out something about the function of these genes. Use e.g. NCBI gene.
+
+Go to HPRD -Query and enter the protein name.
+
+> Q How many interactions do these genes have in HPRD?
+
+Now go to BioGRID and check the two genes again.
 ***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/gorilla.PNG" width="30%"></p>
