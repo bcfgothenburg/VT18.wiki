@@ -4,10 +4,11 @@
 **As with any other sequencing application, whenever we end up with lists of genes, we would like to investigate 
 what are their functions and/or to which pathways they belong to, in other words do a functional analysis.**
 
->Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. The immune system is complex and it is a difficult task to interpret the results even for an expert. But we encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. You are welcome to use references if you like that could give support to your ideas. You might consider that gene-expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage.
+>Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. The immune system is complex and it is a difficult task to interpret the results even for an expert. But we encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. You might consider that gene expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage.
 
->>For all the tools answer: What kind of pathways/functions are significant? Are these related to the type of disease we are analyzing?
+>>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed
 
+First take your genelist and sort it according to adjusted p-value. 
 ***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/gorilla.PNG" width="30%"></p>
@@ -104,4 +105,3 @@ Use the same gene list you have been using. Run Enrichr and look under ``Pathway
 
 ***
 ### Previous: [Home](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
-
