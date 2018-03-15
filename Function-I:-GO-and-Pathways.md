@@ -4,7 +4,7 @@
 **As with any other sequencing application, whenever we end up with lists of genes, we would like to investigate 
 what are their functions and/or to which pathways they belong to, in other words do a functional analysis.**
 
->Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. The immune system is complex and it is a difficult task to interpret the results even for an expert. But we encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. You might consider that gene expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage. (In this [paper](https://ac.els-cdn.com/S1995764512600844/1-s2.0-S1995764512600844-main.pdf?_tid=2b7bca94-92e5-4f06-a714-f69f3436d344&acdnat=1521107598_84ffde917a95671d245d0f19a7cc328f) you might find some information about how the host might be utilized by parasite)
+>Your task is to try different tools for functional annotation using the DE genes you obtained from the analysis of individuals infected with visceral leishmaniasis (VL).<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. The immune system is complex and it is a difficult task to interpret the results even for an expert. But we encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. You might consider that gene expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage. (In this [paper](https://ac.els-cdn.com/S1995764512600844/1-s2.0-S1995764512600844-main.pdf?_tid=2b7bca94-92e5-4f06-a714-f69f3436d344&acdnat=1521107598_84ffde917a95671d245d0f19a7cc328f) you will find some information about how the host might be utilized by parasite)
 
 >>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed. For your report you are welcome to try other options.
 
@@ -76,7 +76,7 @@ You can not upload a single ranked list.
 * Functional classification viewed in pie chart
 * Statistical overrepresentation test
   * Explore different Annotation Data Sets
-  * Make sure to have a loot at the different visualizations when you use a PANTHER Annotation Data Set
+  * Make sure to have a look at the different visualizations when you use a PANTHER Annotation Data Set
 
 ***
 <p  align="center">
@@ -88,7 +88,12 @@ You can not upload a single ranked list.
 
 Besides the function of the genes, it is also important to place the important genes in a more biological context (aka. pathways). [REACTOME](https://reactome.org) is a curated open source pathway database, that shows us a visualization of how molecules interact with each other.
 
-Go to the ``Analyze Data`` page and paste your list of significant genes. Run with default values.
+Go to the ``Analyze Data`` page and paste your list of significant genes. 
+In the detail panel you will se a sorted list with the most enriched pathways at top. Click on one of them and see to the left how this pathway is placed in the hierarchy of pathways. Now click at the node representating the most enriched pathway in the pathway panel to get a more detailed picture. Zoom in to check what genes were in your submitted set. 
+
+Take picture for download that shows some of your submitted genes. 
+
+Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
 
 Instructions will be given on site.
 
