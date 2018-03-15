@@ -95,7 +95,6 @@ Take picture for download that shows some of your submitted genes.
 
 Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
 
-Instructions will be given on site.
 
 
 ***
