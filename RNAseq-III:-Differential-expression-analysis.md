@@ -47,7 +47,6 @@ Now we load the gene counts:
 ```r
 # Reading the sample information 
 counts <- read.table("geneCounts.txt", header=TRUE, row.names=1, sep="\t", as.is=TRUE)
-colnames(counts) <- sampleNames
 head(counts)
 ```
 
@@ -75,8 +74,6 @@ Or we can look at the Euclidean distance:
 # Calculating distance among samples
 sampleDist <- dist(t(assay(rld)))
 sampleDistMtx <- as.matrix(sampleDist)
-rownames(sampleDistMtx) <- sampleNames
-colnames(sampleDistMtx) <- sampleNames
 
 # Plotting the distances
 pheatmap(sampleDistMtx, cluster_rows=sampleDist, cluster_cols=sampleDist, main="Sample distances", fontsize_row=12, annotation_col=annotation_col, annotation_colors=annotation_colors)
@@ -94,7 +91,6 @@ Now we can proceed with the differential expression testing. The ``DESeq`` funct
 ```r
 # DE test
 dds <- DESeq(dds)
-colnames(dds) <- sampleNames
 head(dds)
 
 # Extracting the results
@@ -153,7 +149,6 @@ sig2heatmap <- assay(rld)[rownames(assay(rld))%in%rownames(res_sig),]
 
 # Calculating the difference of the counts to the mean value
 sig2heatmap_Mean <- sig2heatmap - rowMeans(sig2heatmap)
-colnames(sig2heatmap_Mean) <- sampleNames
 
 # Plotting
 pheatmap(sig2heatmap_Mean, main="VL_vs_Ctrl Significant DE genes (0.01)", annotation_col=annotation_col, annotation_colors=annotation_colors, show_rownames=FALSE)
@@ -169,11 +164,9 @@ res_top <-res_sig[order(res_sig$padj),][1:top,]
 
 # Selecting the rlog-transformed counts of the DE genes
 top2heatmap <- assay(rld)[rownames(assay(rld))%in%rownames(res_top),]
-colnames(top2heatmap) <- sampleNames
 
 # Calculating the difference of the counts to the mean value
 top2heatmap_Mean <- top2heatmap - rowMeans(top2heatmap)
-colnames(top2heatmap_Mean) <- sampleNames
 
 # Plotting
 pheatmap(top2heatmap_Mean, main="VL_vs_Ctrl Significant DE genes (0.01)", annotation_col=annotation_col, annotation_colors=annotation_colors)
