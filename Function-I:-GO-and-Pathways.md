@@ -71,6 +71,8 @@ To find which GO terms are over-represented (or under-represented) in a gene set
 
 Use your preferred set of significant genes to explore:
 
+Note that in Panther you only upload a target set. The background is incorporated in the program.
+You can not upload a single ranked list.
 * Functional classification viewed in pie chart
 * Statistical overrepresentation test
   * Explore different Annotation Data Sets
