@@ -18,9 +18,22 @@ First take your genelist and sort it according to adjusted p-value.
 
 Go to HPRD -Query and enter the protein name.
 
-> Q How many interactions do these genes have in HPRD?
+> Q. How many interactions do these genes have in HPRD?
 
 Now go to BioGRID and check the two genes again.
+
+> Q. How many interactions do you find for the two genes in Biogrid? 
+
+> Q. Why do you think there is a difference? Make network graphs and download.
+
+Now look at String. Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20.
+
+>Q. Can you find the interactor TP53 for your most significant gene? If so click on legend and check what type of edges you have for this interaction?
+
+In String you can upload more than one protein at once. Try to up-load the 20 most significant genes.
+
+>Q. Do any of the proteins physically interact?
+
 ***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/gorilla.PNG" width="30%"></p>
@@ -29,19 +42,21 @@ Now go to BioGRID and check the two genes again.
 ## GO analysis assignment with GOrilla
 
 [GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
-one single ranked list (ranked by p-value).
+one single ranked list (ranked by adjusted p-value).
 
-For the ``two lists`` approach extract the genes from ``VL_vs_Ctrl_DE.txt`` that are significant using the threshold padj < &alpha;. If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Paste your extracted `Ensemble IDs directly into the tool ``GOrilla``. 
+First start to upload a single list, that is your list with DE genes sorted by adjusted p-value.
+You should only have the Gene symbols or Ensembl IDs in the list when you submit to Gorilla.
+> Q. What are the most enriched GO terms?
+
+Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.01.
+If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Now divide the list in up-regulated and down-regulated genes. 
+Paste your extracted `Ensemble IDs or GeneSymbols directly into the tool ``GOrilla`` as your target set.
 
 As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
+> Q. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
 
 You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
 Tick the option to display results with ``REViGO``.
-
-Once you have understood the output, try the following:
-
-  * Test to look at up-regulated and down-regulated genes separately and see if you get different results from comparing all significant genes together.
-  * Test the single ranked list option.
 
 [REViGO](http://revigo.irb.hr/) is a tool that clusters and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
 
