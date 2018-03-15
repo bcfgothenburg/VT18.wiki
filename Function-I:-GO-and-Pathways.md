@@ -77,7 +77,7 @@ You can not upload a single ranked list.
 * Statistical overrepresentation test
   * Explore different Annotation Data Sets
   * Make sure to have a look at the different visualizations when you use a PANTHER Annotation Data Set
-
+> Q. Compare with your results from Gorilla
 ***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/reactome.PNG" width="30%"></p>
@@ -89,11 +89,13 @@ You can not upload a single ranked list.
 Besides the function of the genes, it is also important to place the important genes in a more biological context (aka. pathways). [REACTOME](https://reactome.org) is a curated open source pathway database, that shows us a visualization of how molecules interact with each other.
 
 Go to the ``Analyze Data`` page and paste your list of significant genes. 
-In the detail panel you will se a sorted list with the most enriched pathways at top. Click on one of them and see to the left how this pathway is placed in the hierarchy of pathways. Now click at the node representating the most enriched pathway in the pathway panel to get a more detailed picture. Zoom in to check what genes were in your submitted set. 
+In the detail panel you will se a sorted list with the most enriched pathways at top. Click on one of them and see to the left how this pathway is placed in the hierarchy of pathways. Now click at the node representating the most enriched pathway in the pathway panel to get a more detailed picture. 
 
-Take picture for download that shows some of your submitted genes. 
+> Q. Zoom in to check what genes were in your submitted set in most enriched pathway. 
 
-Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
+> Q. Take picture for download that shows some of your submitted genes. 
+
+> Q. Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
 
 
 
