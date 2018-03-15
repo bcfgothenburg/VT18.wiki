@@ -16,17 +16,17 @@ First take your genelist and sort it according to adjusted p-value.
 
 > Q. Find out something about the function of these genes. Use e.g. NCBI gene.
 
-Go to HPRD -Query and enter the protein name.
+Go to [HPRD ](http://www.hprd.org) -Query and enter the protein name.
 
 > Q. How many interactions do these genes have in HPRD?
 
-Now go to BioGRID and check the two genes again.
+Now go to [BioGRID](https://thebiogrid.org) and check the two genes again.
 
-> Q. How many interactions do you find for the two genes in Biogrid? 
+> Q. How many interactions do you find for the two genes in BioGRID? 
 
 > Q. Why do you think there is a difference? Make network graphs and download.
 
-Now look at String. Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20.
+Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20.
 
 >Q. Can you find the interactor TP53 for your most significant gene? If so click on legend and check what type of edges you have for this interaction?
 
@@ -48,15 +48,15 @@ First start to upload a single list, that is your list with DE genes sorted by a
 You should only have the Gene symbols or Ensembl IDs in the list when you submit to Gorilla.
 > Q. What are the most enriched GO terms?
 
-Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.01.
+Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.01. I you prefer you may also chose e.g. the 500 most significant genes.
 If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Now divide the list in up-regulated and down-regulated genes. 
 Paste your extracted `Ensemble IDs or GeneSymbols directly into the tool ``GOrilla`` as your target set.
 
-As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
-> Q. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
-
 You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
 Tick the option to display results with ``REViGO``.
+
+As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
+> Q. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
 
 [REViGO](http://revigo.irb.hr/) is a tool that clusters and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
 
@@ -69,7 +69,7 @@ Tick the option to display results with ``REViGO``.
 
 To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://pantherdb.org/).
 
-Use your set of significant genes to explore:
+Use your preferred set of significant genes to explore:
 
 * Functional classification viewed in pie chart
 * Statistical overrepresentation test
