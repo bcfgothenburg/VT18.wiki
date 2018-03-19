@@ -99,19 +99,7 @@ In the detail panel you will se a sorted list with the most enriched pathways at
 
 
 ***
-<p  align="center">
-<img src="https://github.com/bcfgothenburg/VT18/blob/master/ipa.PNG" width="10%"></p>
 
-***
-
-## Pathway Analysis with Ingenuity
-
-The ``Pathway Analysis`` from [Ingenuity](https://www.qiagenbioinformatics.com/product-login/) is another
-alternative for functional analysis.
-
-Instructions will be given on site.
-
-***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/david.PNG" width="30%"></p>
 
@@ -128,6 +116,19 @@ Click at Help and Manual.
 > Q. Do you find similar enriched GO terms as with other tools?<br>
 > Q. Do you find any enriched KEGG pathway for disease?<br>
 > Q. If so click on link to KEGG pathway. What is the disease and what genes were in your list? (blinking red) <br>
+
+***
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ipa.PNG" width="10%"></p>
+
+***
+## Pathway Analysis with Ingenuity
+
+The ``Pathway Analysis`` from [Ingenuity](https://www.qiagenbioinformatics.com/product-login/) is another
+alternative for functional analysis.
+
+Instructions will be given on site.
+
 ***
 
 ### Well done! 
