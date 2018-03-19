@@ -16,7 +16,7 @@ First take your genelist and sort it according to adjusted p-value.
 
 > Q. Find out something about the function of these genes. Use e.g. NCBI gene.
 
-Go to [HPRD ](http://www.hprd.org) -Query and enter the protein name.
+Go to [HPRD ](http://www.hprd.org) -Query and enter the protein names.
 
 > Q. How many interactions do these genes have in HPRD?
 
@@ -127,7 +127,21 @@ Click at Help and Manual.
 The ``Pathway Analysis`` from [Ingenuity](https://www.qiagenbioinformatics.com/product-login/) is another
 alternative for functional analysis.
 
-Instructions will be given on site.
+Upload your data, indicating which columns to upload: ``Gene Name`` as ``ID``, ``log2FoldChange`` as ``Expr Log ratio`` (Observation 1) and ``padj`` as ``Expr False Discovery Rate`` (Observation 1). Click ``Save``.
+
+>Q. How many ``Unmapped IDs`` do you have? Select a couple and look for their annotation. Hint: you can use Ensembl
+
+Run a new ``Core Analysis``, select ``Expression Analysis`` and ``Expr Log Ratio``. Remember that for running a ``Core Analysis`` you should have around 2000 genes, so feel free to filter the data as you see fit. Once the analysis is done inspect the ``Canonical Pathways``.
+
+A positive z-score (orange) indicates that the pathway is predicted to be upregulated, while the negative z-score (blue) indicates a downregulated pathway. Select ``Stacked Bar Chart``, this view will show you the upregulated (red) and downregulated (green) proteins that are part of that specific pathway. Select one of the pathways and click on "open pathway". This will open the graphical representation of your selected pathway. 
+
+Let's add upstream/downstream effects. Click on ``Overlay`` and select ``MAP (Molecule Activity Predictor)`` and click on ``Start prediction``. You will notice that predictions on activation(orange) and inhibition(blue) are now highlighted.
+
+>Q. Can you find any inconsistent findings (yellow)? What is an inconsistent finding?
+
+Now inspect the ``Diseases & Functions`` tab. 
+
+>Q. Is this information in line with the type of disease we are investigating?
 
 ***
 
