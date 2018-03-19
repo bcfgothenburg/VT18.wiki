@@ -148,4 +148,4 @@ Now inspect the ``Diseases & Functions`` tab.
 ### Well done! 
 
 ***
-### Previous: [Home](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
+### Home:[Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
