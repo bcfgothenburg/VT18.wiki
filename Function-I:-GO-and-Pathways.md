@@ -68,8 +68,7 @@ As for the _background_ set, you can use the full set of genes in your ``VL_vs_C
 ## GO enrichment analysis with PANTHER
 
 To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://pantherdb.org/).
-Note that in Panther you only upload a target set. The background is incorporated in the program.
-You can not upload a single ranked list.
+Note that in Panther you only upload a target set, which can be ranked or not ranked. The background is incorporated in the program. 
 Use your preferred set of significant genes to explore:
 
 * Functional classification viewed in pie chart
