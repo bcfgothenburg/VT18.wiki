@@ -12,11 +12,11 @@ what are their functions and/or to which pathways they belong to, in other words
 First take your genelist and sort it according to adjusted p-value.
 > Q. What is the name of the most significant gene?
 
-> Q. What is the name of the most upregulated gene that is also significant? (p-value < 0.01)
+> Q. What is the name of the most upregulated gene that is also significant? (padj < 0.01)
 
 > Q. Find out something about the function of these genes. Use e.g. NCBI gene.
 
-Go to [HPRD ](http://www.hprd.org) -Query and enter the protein names.
+Go to [HPRD ](http://www.hprd.org) - Query and enter the protein names.
 
 > Q. How many interactions do these genes have in HPRD?
 
