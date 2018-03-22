@@ -7,7 +7,6 @@ what are their functions and/or to which pathways they belong to.
 The first thing to do is to annotate our peaks, in other words, associate our genomic regions with nearby genes. 
 
 From the peak file, ``XXX.macs2_peaks.narrowPeak``, filter the peaks so you have the 1000 most significant protein binding regions. Select the chr,start and end columns and create a new file. 
-https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-II:-Experiment-and-sequencing-QC
 [GREAT](http://bejerano.stanford.edu/great/public/html/index.php) assigns biological meaning to non-coding genomic regions by analyzing nearby genes annotation.
 
 * Go to the ``GREAT`` webpage
