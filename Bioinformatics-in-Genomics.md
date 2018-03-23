@@ -10,4 +10,4 @@ Some exercises for the course:
   * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/Function-I:-GO-and-Pathways) 
   * [Protein binding profiles of CTCF accross tissues](https://github.com/bcfgothenburg/VT18/wiki/Chipseq-I:-Introduction) 
   * [Methylation patterns in liver](https://github.com/bcfgothenburg/VT18/wiki/BSseq-I:-Introduction) 
- 
+  * [Gut microbiota profiling in obesity](https://github.com/bcfgothenburg/VT18/wiki/Met-I:-Introduction) 
