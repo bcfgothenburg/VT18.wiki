@@ -47,7 +47,7 @@ prinseq-lite.pl -verbose \
 multiqc .
 ```
 
-Have a look at ``multiqc_pear_trim.html``
+Have a look at ``multiqc_pear_filter.html``
 
 >Q. What do you think about the filter strategy?
 
