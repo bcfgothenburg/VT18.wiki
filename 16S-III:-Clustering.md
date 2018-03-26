@@ -89,6 +89,6 @@ qiime tools export rooted-tree.qza --output-dir tree
 If you want to display the tree go to [NCBI's Tree View](https://www.ncbi.nlm.nih.gov/projects/treeview/index.html) and upload the ``tree.nwk``. Remember that you are looking at how the ASV's are related to each other, since we haven't done any taxonomic annotation so far.
 
 ***
-### Next: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/Met-IV:-Diversity-measures)
-### Previous: [16S II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/Met-II:-QC-and-filtering)
+### Next: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/16S-IV:-Diversity-measures)
+### Previous: [16S II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/16S-II:-QC-and-filtering)
 
