@@ -22,9 +22,17 @@ qiime taxa barplot \
   --o-visualization taxa-bar-plots.qzv
 ```
 
->Q. Recall that our rep-seqs.qzv visualization allows you to easily BLAST the sequence associated with each feature against the NCBI nt database. Using that visualization and the taxonomy.qzv visualization created here, compare the taxonomic assignments with the taxonomy of the best BLAST hit for a few features. How similar are the assignments? If they’re dissimilar, at what taxonomic level do they begin to differ (e.g., species, genus, family, ...)?
+Look for the most frequent sequence (the one you blasted before) in ``taxonomy.qzv``
 
->Q. Visualize the samples at Level 2 (which corresponds to the phylum level in this analysis), and then sort the samples by BodySite, then by Subject, and then by DaysSinceExperimentStart. What are the dominant phyla in each in BodySite? Do you observe any consistent change across the two subjects between DaysSinceExperimentStart 0 and the later timepoints?
+>Q. Does it have the same taxonomy assignment?
+
+Open ``taxa-bar-plots.qzv``
+
+>Q. What do the different taxonomic levels refer to?
+
+Test the different sorting and taxonomic levels
+
+>Q. What can you conclude from this?
 
 ***
 ### Next: [Met VI: Differential abundance](https://github.com/bcfgothenburg/VT18/wiki/Met-VI:Differential-abundance)
