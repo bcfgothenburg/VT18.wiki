@@ -35,7 +35,7 @@ Test the different sorting and taxonomic levels
 >Q. What can you conclude from this?
 
 ***
-### Next: [Met VI: Differential abundance](https://github.com/bcfgothenburg/VT18/wiki/Met-VI:Differential-abundance)
-### Previous: [Met IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/Met-IV:-Diversity-measures)
+### Next: [16S VI: Differential abundance](https://github.com/bcfgothenburg/VT18/wiki/Met-VI:Differential-abundance)
+### Previous: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/Met-IV:-Diversity-measures)
 
 
