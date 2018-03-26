@@ -23,7 +23,7 @@ qiime demux summarize \
 
 Load ``filter.qzv``at https://view.qiime2.org
 
->Q. 
+>Q. Which sample has the least sequence counts?
 
 ## Clustering (Deblur)
 
@@ -53,8 +53,9 @@ qiime feature-table tabulate-seqs \
   --i-data rep-seqs.qza \
   --o-visualization rep-seqs.qzv
 ```
-Have a look at the and ``deblur-stats.qzv`` and ``rep-seqs.qzv``
+Have a look at the ``deblur-stats.qzv``.
 
+>Q.
 
 The ``table.qzv`` file is a summary of how many sequences are associated with each sample and with each feature, histograms of those distributions, and some related summary statistics. While the ``rep-seqs.qzv`` file has links to easily BLAST each sequence against the NCBI nt database. 
 
@@ -62,7 +63,7 @@ The ``table.qzv`` file is a summary of how many sequences are associated with ea
 
 ## Phylogenetic tree for diversity analyses (MAFFT, FastTree)
 
-To generate phylogenetic diversity metrics (alpha and beta diversity) it is necessary to create a rooted phylogenetic tree of the ASV (amplicon sequence variant). In short we:
+Now, we will generate a rooted phylogenetic tree of our clusters. This will be used for the diversity metrics (alpha and beta diversity). In short we:
 
 * make a multiple sequence alignment with [MAFFT](https://mafft.cbrc.jp/alignment/software/)
 * mask the highly variable regions
@@ -78,13 +79,11 @@ qiime alignment mask \
   --i-alignment aligned-rep-seqs.qza \
   --o-masked-alignment masked-aligned-rep-seqs.qza
 
-
 qiime phylogeny midpoint-root \
   --i-tree unrooted-tree.qza \
   --o-rooted-tree rooted-tree.qza
 
-qiime tools export rooted-tree.qza --output-dir  tree
-
+qiime tools export rooted-tree.qza --output-dir tree
 ```
 
 If you want to display the tree go to [NCBI's Tree View](https://www.ncbi.nlm.nih.gov/projects/treeview/index.html) and upload the ``.nwk``. Remember that you are looking at how the ASV's are related to each other, since we haven't done any taxonomic annotation so far.
