@@ -83,6 +83,6 @@ qiime diversity beta-group-significance \
 
 
 ***
-### Next: [Met V: Taxonomic classification](https://github.com/bcfgothenburg/VT18/wiki/Met-V:-Taxonomic-classification)
-### Previous: [Met III: Clustering](https://github.com/bcfgothenburg/VT18/wiki/Met-III:-Clustering)
+### Next: [16S V: Taxonomic classification](https://github.com/bcfgothenburg/VT18/wiki/Met-V:-Taxonomic-classification)
+### Previous: [16S III: Clustering](https://github.com/bcfgothenburg/VT18/wiki/Met-III:-Clustering)
 
