@@ -23,7 +23,7 @@ _Due to limit in time, you won't be running some analysis, but rather interpreti
 | gen-OB | |
 
 ***
-### Next: [Met II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/Met-II:-QC-and-filtering)
+### Next: [16S II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/Met-II:-QC-and-filtering)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
 
