@@ -60,7 +60,7 @@ The ``bottom plot`` illustrates the number of samples that remain in each group 
 
 ## Beta diversity
 
-CORRECT? Let's now test whether distances between samples within a group are more similar to each other than they are to samples from the other groups.
+TEXT Let's now test whether distances between samples within a group are more similar to each other than they are to samples from the other groups.
 
 ```
 qiime diversity beta-group-significance \
