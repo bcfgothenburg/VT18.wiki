@@ -6,6 +6,9 @@
 >Your task is to identify if any of the microbiota profiles are associated with any of the studied features.<br><br>Write a report where you shortly describe the different steps taken to generate the taxonomical profiles as well as the differential abundance testing. Include details you may consider important. Incorporate relevant graphical representations and your overall conclusions.
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report.
+
+This practical is based on the [QIMME 2 tutorial](https://docs.qiime2.org/2018.2/tutorials/moving-pictures/)
+
 ***
 <p  align="center">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/metagenomics.PNG" width="30%"></p>
