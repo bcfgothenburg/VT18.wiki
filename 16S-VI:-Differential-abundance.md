@@ -3,50 +3,41 @@
 
 ## Differential abundance testing with ANCOM
 
-Differential abundance testing in microbiome analysis is an active area of research. ANCOM can be applied to identify features that are differentially abundant (i.e. present in different abundances) across sample groups. ANCOM is implemented in the q2-composition plugin. ANCOM assumes that few (less than about 25%) of the features are changing between groups. 
+Differential abundance testing in microbiome analysis is an active area of research. ANCOM can be applied to identify features that are differentially abundant (i.e. present in different abundances) across sample groups. It assumes that few (less than about 25%) of the features are changing between groups. 
+
+Here we are focusing on testing differential abundance at a specific taxonomic level (L6) between the obese groups. Therefore we use a modified metadata file, that includes only the obese groups.
 
 ```
 qiime feature-table filter-samples \
   --i-table table.qza \
-  --m-metadata-file sample-metadata.tsv \
-  --p-where "BodySite='gut'" \
-  --o-filtered-table gut-table.qza
+  --m-metadata-file sample_data_OB.txt \
+  --o-filtered-table table_OB.qza
 
-qiime composition add-pseudocount \
-  --i-table gut-table.qza \
-  --o-composition-table comp-gut-table.qza
+qiime feature-table summarize \
+  --i-table table_OB.qza \
+  --o-visualization OB_table.qzv \
+  --m-sample-metadata-file sample_data_OB.txt
 
-qiime composition ancom \
-  --i-table comp-gut-table.qza \
-  --m-metadata-file sample-metadata.tsv \
-  --m-metadata-column Subject \
-  --o-visualization ancom-Subject.qzv
-```
-
->Q. Which sequence variants differ in abundance across Subject? In which subject is each sequence variant more abundant? What are the taxonomies of some of these sequence variants? (To answer the last question you’ll need to refer to another visualization that was generated in this tutorial.)
-
-We can also performing a differential abundance test at a specific taxonomic level. 
-
-```
 qiime taxa collapse \
-  --i-table gut-table.qza \
+  --i-table table_OB.qza \
   --i-taxonomy taxonomy.qza \
   --p-level 6 \
-  --o-collapsed-table gut-table-l6.qza
+  --o-collapsed-table OB-gut-table-l6.qza
 
 qiime composition add-pseudocount \
-  --i-table gut-table-l6.qza \
-  --o-composition-table comp-gut-table-l6.qza
+  --i-table OB-gut-table-l6.qza \
+  --o-composition-table OB-comp-gut-table-l6.qza
 
 qiime composition ancom \
-  --i-table comp-gut-table-l6.qza \
-  --m-metadata-file sample-metadata.tsv \
-  --m-metadata-column Subject \
-  --o-visualization l6-ancom-Subject.qzv
+  --i-table OB-comp-gut-table-l6.qza \
+  --m-metadata-file sample_data_OB.txt \
+  --m-metadata-column Group \
+  --o-visualization OB_l6-ancom-Group.qzv
+
 ```
+>Q. Are there any taxonomies that differ in abundance across groups?
 
->Q. Which genera differ in abundance across Subject? In which subject is each genus more abundant?
-
+Great! now you have a basic workflow to analyze 16S metagenomic data!
 
 
 ***
