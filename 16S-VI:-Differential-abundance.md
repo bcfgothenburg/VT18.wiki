@@ -37,7 +37,7 @@ qiime composition ancom \
 ```
 >Q. Are there any taxonomies that differ in abundance across groups?
 
-Great! now you have a basic workflow to analyze 16S metagenomic data!
+### Great! now you have a basic workflow to analyze 16S metagenomic data!
 
 
 ***
