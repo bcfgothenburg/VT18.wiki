@@ -13,14 +13,15 @@
 ***
 _Due to limit in time, you won't be running some analysis, but rather interpreting the results. These analyses can be performed using a web server (Galaxy, for instance), where you can choose an array of tools to produce the same output files you will be provided with. Throughout the practical, we include the command lines we have used in a linux environment to generate the output files._
 
-
 ## The Data
+
+V4 region of the 16S gene amplified fecal samples from different individuals:
 
 | Sample | Description |
 |-------|-------|
-| lean-20 | |
-| ctrl-OB | |
-| gen-OB | |
+| lean | BMI < 30 kg/m2|
+| ctrl-OB | BMI > 30 kg/m2  |
+| gen-OB | BMI > 30 kg/m2 with a genetic syndrome. Generally healthier than ctrl-OB|
 
 ***
 ### Next: [16S II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/16S-II:-QC-and-filtering)
