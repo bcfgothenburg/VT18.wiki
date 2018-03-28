@@ -1,7 +1,7 @@
 ### Course: VT18 Bioinformatics in Genomics (SC00027)
 <hr>
 
-Diversity analysis, or Ecological measures TEXT
+Diversity measurements help you describe ecological properties in your community. You can find more information [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517945/).
 
 ``QIIME`` calculates the following diversity metrics as default:
 
@@ -19,7 +19,7 @@ Diversity analysis, or Ecological measures TEXT
 
 ## Alpha diversity
 
-TEXT
+This measurement is often estimated as the number of species in a community (species richness).
 
 ```
 qiime diversity core-metrics-phylogenetic \
@@ -46,13 +46,18 @@ qiime diversity alpha-rarefaction \
   --m-metadata-file sample_data.tsv \
   --o-visualization alpha-rarefaction.qzv
 ```
+There are a lot of visualizations, so let's focus on the ``unweighted_unifrac_emperor.qzv`` file. Select different colors/shapes to visualize the Gender and Group. 
+
+>Q. Do you see any obvious clustering?
 
 >Q. Which categorical sample metadata columns are most strongly associated with the differences in microbial community richness? Are these differences statistically significant? Hint: Look at ``faith-pd-group-significance.qzv``
 
 >Q. Which categorical sample metadata columns are most strongly associated with the differences in microbial community evenness? Are these differences statistically significant? Hint: Look at ``evenness-group-significance.qzv
 ``
 
-Have a look at the ``alpha-rarefation.qzv`` file. The ``top plot`` is an alpha rarefaction plot, and is primarily used to determine if the richness of the samples has been fully observed or sequenced. If the lines in the plot appear to “level out” (i.e., approach a slope of zero) at some sampling depth along the x-axis, that suggests that collecting additional sequences beyond that sampling depth would not be likely to result in the observation of additional features. If the lines in a plot don’t level out, this may be because the richness of the samples hasn’t been fully observed yet (because too few sequences were collected), or it could be an indicator that a lot of sequencing error remains in the data (which is being mistaken for novel diversity).
+Have a look at the ``alpha-rarefation.qzv`` file. Select the ``observer_otus`` Metric.
+
+The ``top plot`` is an alpha rarefaction plot, and is primarily used to determine if the richness of the samples has been fully observed or sequenced. If the lines in the plot appear to “level out” (i.e., approach a slope of zero) at some sampling depth along the x-axis, that suggests that collecting additional sequences beyond that sampling depth would not be likely to result in the observation of additional features. If the lines in a plot don’t level out, this may be because the richness of the samples hasn’t been fully observed yet (because too few sequences were collected), or it could be an indicator that a lot of sequencing error remains in the data (which is being mistaken for novel diversity).
 
 >Q. Do the samples had enough sequences, so that richness was fully observed?
 
@@ -60,7 +65,7 @@ The ``bottom plot`` illustrates the number of samples that remain in each group 
 
 ## Beta diversity
 
-TEXT Let's now test whether distances between samples within a group are more similar to each other than they are to samples from the other groups.
+This measures the diversity among communities.
 
 ```
 qiime diversity beta-group-significance \
@@ -79,7 +84,7 @@ qiime diversity beta-group-significance \
 ```
 
 
->Q. Are the associations between ``gender`` and differences in microbial composition statistically significant? How about ``group``?
+>Q. Are the associations between ``gender`` and differences in microbial composition statistically significant? How about ``group``? Hint: Inspect the ``unweighted-unifrac-group-significance.qzv`` and ``unweighted-unifrac-gender-significance.qzv`` files.
 
 
 ***
