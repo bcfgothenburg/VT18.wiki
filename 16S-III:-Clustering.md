@@ -53,13 +53,21 @@ qiime feature-table tabulate-seqs \
   --i-data rep-seqs.qza \
   --o-visualization rep-seqs.qzv
 ```
-Have a look at the ``deblur-stats.qzv``.
 
->Q.
+The ``table.qzv`` file is a summary of how many sequences are associated with each sample and with each feature, histograms of those distributions, and some related summary statistics.
 
-The ``table.qzv`` file is a summary of how many sequences are associated with each sample and with each feature, histograms of those distributions, and some related summary statistics. While the ``rep-seqs.qzv`` file has links to easily BLAST each sequence against the NCBI nt database. 
+>Q. How many features do you end up with after ``Deblur``? And what does this mean?
 
->Q. What is the annotation of the most frequent sequence? Hint: Find the most frequent sequence from ``table.qzv`` under the ``Feature table`` table. Then find the sequence ID in the ``rep-seqs.qzv`` and follow the link
+
+ While the ``rep-seqs.qzv`` file has links to easily BLAST each sequence against the NCBI nt database. 
+
+>Q. What is the annotation of: 
+>
+>* the most frequent sequence
+>* one of the sequences observed in all the samples
+>* one of the least frequent sequences
+>
+>Hint: Find the most frequent sequence from ``table.qzv`` under the ``Feature Detail`` table. Then find the sequence ID in the ``rep-seqs.qzv`` and follow the link. Once you have the results from BLAST use the first organism hit as annotation
 
 ## Phylogenetic tree for diversity analyses (MAFFT, FastTree)
 
@@ -86,7 +94,7 @@ qiime phylogeny midpoint-root \
 qiime tools export rooted-tree.qza --output-dir tree
 ```
 
-If you want to display the tree go to [NCBI's Tree View](https://www.ncbi.nlm.nih.gov/projects/treeview/index.html) and upload the ``tree.nwk``. Remember that you are looking at how the ASV's are related to each other, since we haven't done any taxonomic annotation so far.
+If you want to display the tree go to [NCBI's Tree View](https://www.ncbi.nlm.nih.gov/projects/treeview/index.html) and upload the ``tree.nwk``. Select ``Tools -> Layout -> Circular Tree`` Remember that you are looking at how the ASV's are related to each other, since we haven't done any taxonomic annotation so far.
 
 ***
 ### Next: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/16S-IV:-Diversity-measures)
