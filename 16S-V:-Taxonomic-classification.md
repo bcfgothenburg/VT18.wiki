@@ -3,7 +3,7 @@
 
 ## Taxonomical classification
 
-Here we assign taxonomy to the ASV's using a pre-trained Naive Bayes classifier that was trained on the Greengenes 13_8 99% OTUs. TEXT
+Here we assign taxonomy to the ASV's using a pre-trained Naive Bayes classifier that was trained on the Greengenes 13_8 99% OTUs, a 16S reference database, with clustered sequences at 99% sequence similarity.
 
 ```
 qiime feature-classifier classify-sklearn \
@@ -22,9 +22,8 @@ qiime taxa barplot \
   --o-visualization taxa-bar-plots.qzv
 ```
 
-Look for the most frequent sequence (the one you blasted before) in ``taxonomy.qzv``
+The ``taxonomy.qzv`` file contains the taxonomy on each of our ASVs. Look for the sequences you blasted before and see if they have the same taxonomy assignment.
 
->Q. Does it have the same taxonomy assignment?
 
 Open ``taxa-bar-plots.qzv``
 
