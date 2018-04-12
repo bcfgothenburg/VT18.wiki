@@ -254,7 +254,7 @@ sum(res$fdr < 0.05)
 Save the results as a tab separated file:
 
 ```r
-write.table(res, file="results.txt", col.names=TRUE,row.names=TRUE, sep="\t", quote=FALSE)
+write.table(res, file="results.txt", col.names=NA, row.names=TRUE, sep="\t", quote=FALSE)
 ```
 	
 ## Graphical representation of the data
