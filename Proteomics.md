@@ -1,4 +1,4 @@
-### Course: VT17 Proteomics (SC00003)
+### Course: VT18 Proteomics (SC00003)
 <hr>
 
 **The aim of this practical is to get familiar with some statistical and bioinformatics methods to analyze QMS data, such as clustering, statistical significance among two groups, graphical representation and pathway analysis.**
