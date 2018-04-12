@@ -42,11 +42,11 @@ The  ``tail`` command will show you the last lines of your variables:
 tail(myData)
 ```
 	
-In some cases there would be columns and/or rows annotated as ``NA``. These are tricky columns/rows so let's remove them. For instance if you have ``695`` rows and ``8`` columns with data (excluding the header), use:
+In some cases there would be columns and/or rows annotated as ``NA``. These are tricky columns/rows so let's remove them. For instance if you have ``695`` rows and ``10`` columns with data (excluding the header), use:
 	
 
 ```r
-myData <- myData[1:695, 1:8]
+myData <- myData[1:695, 1:10]
 ```
 
 Check the data with:
@@ -61,7 +61,7 @@ Now let's select data columns that have the protein expression:
 
 
 ```r
-expr <- myData[,3:8] 	
+expr <- myData[,3:10] 	
 head(expr)
 ```
 
@@ -145,9 +145,9 @@ Now, let's visualize the PCA for the samples:
 
 ```r
 pc <- expr.t.pc$x
-plot(pc[1:6,1], pc[1:6,2], col="white", xlab="PC1", ylab="PC2")
-text(pc[1:3,1], pc[1:3,2], colnames(expr.log)[1:3])
-text(pc[4:6,1], pc[4:6,2], colnames(expr.log)[4:6], col="red")
+plot(pc[1:8,1], pc[1:8,2], col="white", xlab="PC1", ylab="PC2")
+text(pc[1:4,1], pc[1:4,2], colnames(expr.log)[1:4])
+text(pc[5:8,1], pc[5:8,2], colnames(expr.log)[5:8], col="red")
 ```
 
 ``col`` sets the color, while ``xlab`` and ``ylab`` sets the labels for the *x* and *y* axis.
@@ -163,21 +163,21 @@ As a first step, we need to merge our biological replicates, so let's calculate 
 
 
 ```r
-mean(as.numeric(expr[1,1:3])) 
+mean(as.numeric(expr[1,1:4])) 
 ```
 
 In principal we would need to do this for every row!, however, R helps us to analyze all the data in one single step. The ``apply`` function tells R to do the same calculation over the entire data (How to use ``apply`` is out of the scope for this practical, but feel free to ask if you are curious):
 
 
 ```r
-head(apply(expr[,1:3], 1, mean))
+head(apply(expr[,1:4], 1, mean))
 ```
 
 Now, we will use ``cbind`` to add the results (in this case the calculated means) as 2 extra columns at the end of our data matrix:
 	
 
 ```r
-expr.mn <- cbind(expr, mean_plus = apply(expr[,1:3], 1, mean), mean_minus = apply(expr[,4:6], 1, mean))
+expr.mn <- cbind(expr, mean_plus = apply(expr[,1:4], 1, mean), mean_minus = apply(expr[,5:8], 1, mean))
 head(expr.mn)
 ```
   
@@ -216,7 +216,7 @@ Let's use the ``t.test`` function:
 
 
 ```r
-t.test(log2(expr[1,1:3]), log2(expr[1,4:6]))
+t.test(log2(expr[1,1:4]), log2(expr[1,5:8]))
 ```
 
 >Q. What is the p-value of this test? Is it significant?
@@ -225,7 +225,7 @@ t.test(log2(expr[1,1:3]), log2(expr[1,4:6]))
 	
 
 ```r
-res <- cbind(expr.mn.fc, pvalue = apply(expr.mn.fc, 1, function(x) {t.test(log2(x[1:3]), log2(x[4:6]))$p.value}))
+res <- cbind(expr.mn.fc, pvalue = apply(expr.mn.fc, 1, function(x) {t.test(log2(x[1:4]), log2(x[5:8]))$p.value}))
 head(res)
 ```
 
@@ -265,7 +265,7 @@ First, we need to create a matrix with the data:
  
 
 ```r
-heatdata <- as.matrix(res[,1:6])
+heatdata <- as.matrix(res[,1:8])
 ```
 
 And then the heatmap:
@@ -283,8 +283,8 @@ Now let's create another heatmap where we use only those peptides with a ``p-val
 	
 
 ```r
-set <- na.omit(res[res$fdr <= 0.05, 1:6])
-heatdata2 <- as.matrix(set[,1:6])
+set <- na.omit(res[res$fdr <= 0.05, 1:8])
+heatdata2 <- as.matrix(set[,1:8])
 heatmap(heatdata2, Colv=NA, margins=c(10,5))
 ```
 
