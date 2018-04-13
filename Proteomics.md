@@ -100,6 +100,8 @@ If the data is skewed to the right it is a good idea to log-transform to get clo
 
 ![](http://bolt.mph.ufl.edu/files/2012/07/images-mod1-histogram5.gif)
 
+Save the plots by clicking on ``File -> Save as -> PDF`` in R.
+
 >Q. Do you need to log-transform?
 
 If you need to log-transform use the function ``log2``:
