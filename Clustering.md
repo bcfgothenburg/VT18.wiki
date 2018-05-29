@@ -149,8 +149,7 @@ data(sacurine)
 names(sacurine)
 ```
 
-    ## [1] "dataMatrix"       "sampleMetadata"   "variableMetadata"
-
+    
 ``` r
 attach(sacurine)
 
@@ -158,8 +157,4 @@ attach(sacurine)
 sacurine.pls <- opls(dataMatrix, sampleMetadata$bmi)
 ```
 
-    ## PLS
-    ## 183 samples x 109 variables and 1 response
-    ## standard scaling of predictors and response(s)
-    ##       R2X(cum) R2Y(cum) Q2(cum) RMSEE pre ort pR2Y  pQ2
-    ## Total    0.194    0.401   0.234  2.43   2   0 0.05 0.05
+    
