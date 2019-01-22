@@ -163,4 +163,5 @@ sequences described as ``partial``?
 ***
 ### Next: [BioInf II: UCSC](https://github.com/bcfgothenburg/VT18/wiki/BioInf-II:-UCSC)
 ### Previous: [Introduction to Bioinformatics](https://github.com/bcfgothenburg/VT18/wiki/Introduction-to-Bioinformatics)
-
+***
+_Created by Marcela Dávila and Tore Samuelsson_
