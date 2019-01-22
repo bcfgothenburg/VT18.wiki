@@ -110,3 +110,5 @@ How many regions per chromosome were targeted? Make sure to order the data showi
 
 ### Next: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/VT18/wiki/Unix-IV:-NGS-data-quality) 
 ### Previous: [Unix II: Some basic commands](https://github.com/bcfgothenburg/VT18/wiki/Unix-II:-Some-basic-commands) 
+***
+_Created by Marcela Dávila_
