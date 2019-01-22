@@ -81,3 +81,5 @@ you may want to load ``AS_2.gatk.raw.flag.vcf``, ``AS_ctrl.gatk.raw.flag.vcf``, 
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 ### Previous: [Exome V: Variant calling](https://github.com/bcfgothenburg/VT18/wiki/Exome-V:-Variant-calling)
+***
+_Created by Marcela Dávila_
