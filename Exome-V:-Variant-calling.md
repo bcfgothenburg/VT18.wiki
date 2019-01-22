@@ -58,3 +58,5 @@ Some mutations are slightly faded, what does this mean?
 ***
 ### Next: [Exome VI: Variant annotation and filtering](https://github.com/bcfgothenburg/VT18/wiki/Exome-VI:-Variant-annotation-and-filtering)
 ### Previous: [Exome IV: Alignment visualization](https://github.com/bcfgothenburg/VT18/wiki/Exome-IV:-Alignment-visualization)
+***
+_Created by Marcela Dávila_
