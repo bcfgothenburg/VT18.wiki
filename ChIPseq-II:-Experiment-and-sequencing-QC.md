@@ -60,4 +60,5 @@ Open the cross-correlation plots (``XXX.xcor.pdf``). These are generated with th
 ***
 ### Next: [ChIPseq III: Alignment postprocessing](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-III:-Alignment-postprocessing)
 ### Previous: [ChIPseq I: Introduction](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-I:-Introduction)
-
+***
+_Created by Marcela Dávila and Santhilal Subash_
