@@ -117,5 +117,7 @@ Now let's download the list as a table. Click on ``Reports -> Probe Group report
 ***
 ### Previous: [BSseq III: Extraction and filtering](https://github.com/bcfgothenburg/VT18/wiki/BSseq-III:-Extraction-and-filtering)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
+***
+_Created by Marcela Dávila and Martina Olsson_
 
 
