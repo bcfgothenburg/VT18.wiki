@@ -27,3 +27,5 @@ Now that you have the targeted genes. Perform a functional analysis using any of
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 ### Previous: [ChIPseq V: Peak calling](https://github.com/bcfgothenburg/VT18/wiki/ChIPseq-V:-Peak-calling)
+***
+_Created by Marcela Dávila and Santhilal Subash_
