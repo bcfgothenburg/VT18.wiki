@@ -84,3 +84,5 @@ Then click on ``Protein`` to the left. Scroll down.
 
 ***
 ### Previous: [BioInf III: UCSC](https://github.com/bcfgothenburg/VT18/wiki/BioInf-II:-UCSC)
+***
+_Created by Marcela Dávila_
