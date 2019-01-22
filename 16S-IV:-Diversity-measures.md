@@ -90,4 +90,6 @@ qiime diversity beta-group-significance \
 ***
 ### Next: [16S V: Taxonomic classification](https://github.com/bcfgothenburg/VT18/wiki/16S-V:-Taxonomic-classification)
 ### Previous: [16S III: Clustering](https://github.com/bcfgothenburg/VT18/wiki/16S-III:-Clustering)
+***
+_Created by Marcela Dávila and Lisa Olsson_
 
