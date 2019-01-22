@@ -49,4 +49,5 @@ Once you have the list, ran Enrichr. Look under ``Pathways`` and ``Ontologies``.
 ***
 
 ### Previous: [Introduction to Bioinformatics](https://github.com/bcfgothenburg/VT18/wiki/Introduction-to-Bioinformatics)
-
+***
+_Created by Marcela Dávila and Katarina Truvé_
