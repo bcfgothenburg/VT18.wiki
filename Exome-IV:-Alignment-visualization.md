@@ -40,3 +40,5 @@ Load ``AS_2.sort.mkdup.bam.tdf`` and ``AS_ctrl.sort.mkdup.bam.tdf``
 ***
 ### Next: [Exome V: Variant calling](https://github.com/bcfgothenburg/VT18/wiki/Exome-V:-Variant-calling)
 ### Previous: [Exome III: Mapping to a reference genome](https://github.com/bcfgothenburg/VT18/wiki/Exome-III:-Mapping-to-a-reference-genome)
+***
+_Created by Marcela Dávila_
