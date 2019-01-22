@@ -140,5 +140,6 @@ Play around and change the settings if you like!
 ***
 ### Next: [Genome Browsers III: Ensembl](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-III%3A-Ensembl/)
 ### Previous: [Genome Browsers I: NCBI](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-I%3A-NCBI/)
-
+***
+_Created by Tore Samuelsson, Marcela Dávila and Katarina Truvé_
 
