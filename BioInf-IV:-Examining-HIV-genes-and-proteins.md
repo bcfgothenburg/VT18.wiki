@@ -248,3 +248,5 @@ In a previous exercise, you aligned RT sequences from AZT resistant strains usin
 
 ***
 ### Previous: [Introduction to Bioinformatics](https://github.com/bcfgothenburg/VT18/wiki/Introduction-to-Bioinformatics)
+***
+_Created by Marcela Dávila and Tore Samuelsson_
