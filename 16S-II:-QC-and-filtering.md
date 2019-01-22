@@ -53,6 +53,8 @@ Have a look at ``multiqc_pear_filter.html``
 ***
 ### Next: [16S III: Clustering](https://github.com/bcfgothenburg/VT18/wiki/16S-III:-Clustering)
 ### Previous: [16S I: Introduction](https://github.com/bcfgothenburg/VT18/wiki/16S-I:-Introduction)
+***
+_Created by Marcela Dávila and Lisa Olsson_
 
 
 
