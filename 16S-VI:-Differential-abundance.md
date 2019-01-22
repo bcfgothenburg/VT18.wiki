@@ -41,7 +41,7 @@ qiime composition ancom \
 
 
 ***
-### Previous: [16S VI: Taxonomical classification](https://github.com/bcfgothenburg/VT18/wiki/16S-VI:Taxonomic-classification)
+### Previous: [16S VI: Taxonomical classification](https://github.com/bcfgothenburg/VT18/wiki/16S-V:-Taxonomic-classification)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
 
 ***
