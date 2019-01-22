@@ -36,5 +36,7 @@ Test the different sorting and taxonomic levels
 ***
 ### Next: [16S VI: Differential abundance](https://github.com/bcfgothenburg/VT18/wiki/16S-VI:-Differential-abundance)
 ### Previous: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/16S-IV:-Diversity-measures)
+***
+_Created by Marcela Dávila and Lisa Olsson_
 
 
