@@ -228,3 +228,5 @@ Try to plot some other genes
 [BioInf VI: Functional annotation in visceral leishmaniasis](https://github.com/bcfgothenburg/VT18/wiki/BioInf-VI:-Functional-annotation-in-visceral-leishmaniasis)
 ***
 ### Previous: [Introduction to Bioinformatics](https://github.com/bcfgothenburg/VT18/wiki/Introduction-to-Bioinformatics)
+***
+_Created by Marcela Dávila_
