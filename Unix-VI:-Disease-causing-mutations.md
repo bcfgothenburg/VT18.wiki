@@ -91,3 +91,5 @@ info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinforma
 ***
 ### Next: [Unix VII: Attempt of murder?](https://github.com/bcfgothenburg/VT18/wiki/Unix-VII:-Attempt-of-murder%3F) 
 ### Previous: [Unix V: Comparing two quantification methods](https://github.com/bcfgothenburg/VT18/wiki/Unix-V:-Comparing-two-quantification-methods) 
+***
+_Created by Marcela Dávila_
