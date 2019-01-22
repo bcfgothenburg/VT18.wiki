@@ -57,5 +57,6 @@ Open the ``XXX_R1_trimmed.fq.gz_bismark_bt2_SE_report.html`` files and compare t
 ***
 ### Next: [BSseq IV: Differential methylation](https://github.com/bcfgothenburg/VT18/wiki/BSseq-IV:-Differential-methylation)
 ### Previous: [BSseq II: QC and trimming](https://github.com/bcfgothenburg/VT18/wiki/BSseq-II:-QC-and-mapping)
+_Created by Marcela Dávila and Martina Olsson_
 
 
