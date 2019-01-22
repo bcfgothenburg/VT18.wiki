@@ -297,3 +297,5 @@ You can save the plots by clicking on ``File -> Save as -> PDF``.
 A pathway analysis of our statistically significant proteins would help us to identify relationships, mechanisms, functions and pathways of relevance. To do this we will use IPA (Ingenuity Pathway Analysis). 
 
 Go to IPA's login page (http://www.ingenuity.com/products/login), load the data (the excel sheet where you have calculated the p-values and ratios) and run the ``Core analysis``. Feel free to explore all you want.
+***
+_Created by Malin Östensson, Jari Martikainen and Marcela Dávila_
