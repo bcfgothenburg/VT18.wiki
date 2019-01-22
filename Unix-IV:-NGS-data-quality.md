@@ -61,4 +61,5 @@ Run ``fastQC`` on the filtered files and compare their quality to the quality of
 ***
 ### Next: [Unix V: Comparing two quantification methods](https://github.com/bcfgothenburg/VT18/wiki/Unix-V:-Comparing-two-quantification-methods) 
 ### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT18/wiki/Unix-III:-Warm-up-exercises) 
-
+***
+_Created by Marcela Dávila_
