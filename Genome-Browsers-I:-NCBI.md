@@ -138,4 +138,5 @@ Download the list of genes
 ***
 ### Next: [Genome Browsers II: UCSC](https://github.com/bcfgothenburg/VT18/wiki/Genome-Browsers-II:-UCSC)
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
-
+***
+_Created by Marcela Dávila and Tore Samuelsson_
