@@ -99,4 +99,6 @@ If you want to display the tree go to [NCBI's Tree View](https://www.ncbi.nlm.ni
 ***
 ### Next: [16S IV: Diversity measures](https://github.com/bcfgothenburg/VT18/wiki/16S-IV:-Diversity-measures)
 ### Previous: [16S II: QC and filtering](https://github.com/bcfgothenburg/VT18/wiki/16S-II:-QC-and-filtering)
+***
+_Created by Marcela Dávila and Lisa Olsson_
 
