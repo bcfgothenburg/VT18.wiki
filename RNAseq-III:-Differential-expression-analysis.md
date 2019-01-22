@@ -213,5 +213,6 @@ write.table(res_ann, file="VL_vs_Ctrl_DE.txt", col.names=TRUE, row.names=TRUE, s
 
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
-
+***
+_Created by Marcela Dávila_
 
