@@ -133,5 +133,6 @@ Try ``BLAT``  under ``Tools`` in UCSC to find the location of the sequence.
 ***
 ### Next: [BioInf III: Ensembl](https://github.com/bcfgothenburg/VT18/wiki/BioInf-III:-Ensembl)
 ### Previous: [BioInf II: UCSC](https://github.com/bcfgothenburg/VT18/wiki/BioInf-II:-UCSC)
-
+***
+_Created by Marcela Dávila, Tore Samuelsson and Katarina Truvé_
 
