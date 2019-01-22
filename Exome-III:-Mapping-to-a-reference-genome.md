@@ -90,4 +90,5 @@ are there in each sample?
 ***
 ### Next: [Exome IV: Alignment visualization](https://github.com/bcfgothenburg/VT18/wiki/Exome-IV:-Alignment-visualization)
 ### Previous: [Exome II: QC and trimming](https://github.com/bcfgothenburg/VT18/wiki/Exome-II:-QC-and-trimming)
-
+***
+_Created by Marcela Dávila_
