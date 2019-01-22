@@ -129,4 +129,5 @@ Have a look at the file.
 ***
 ### Next: [RNAseq III: Differential expression analysis](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-III:-Differential-expression-analysis)
 ### Previous: [RNAseq I: Introduction](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-I:-Introduction)
-
+***
+_Created by Marcela Dávila_
