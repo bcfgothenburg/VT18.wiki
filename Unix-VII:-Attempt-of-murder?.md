@@ -95,5 +95,5 @@ in ``FigTree``.
 ***
 
 ### Previous: [Unix VI: Disease causing mutations](https://github.com/bcfgothenburg/VT18/wiki/Unix-VI:-Disease-causing-mutations) 
-
-
+***
+_Created by Marcela Dávila_
