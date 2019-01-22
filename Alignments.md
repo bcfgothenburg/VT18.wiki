@@ -81,4 +81,5 @@ Adjust the height for the ``tdf`` tracks, this is useful when you want to compar
  
 ***
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT18/wiki/Bioinformatics-in-Genomics)
-
+***
+_Created by Marcela Dávila_
