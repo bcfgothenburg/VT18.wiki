@@ -157,4 +157,4 @@ attach(sacurine)
 sacurine.pls <- opls(dataMatrix, sampleMetadata$bmi)
 ```
 
-*Developed by Malin Östensson*    
+*Developed by Malin Östensson, 2018*    
