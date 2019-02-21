@@ -298,4 +298,5 @@ A pathway analysis of our statistically significant proteins would help us to id
 
 Go to IPA's login page (http://www.ingenuity.com/products/login), load the data (the excel sheet where you have calculated the p-values and ratios) and run the ``Core analysis``. Feel free to explore all you want.
 ***
-_Created by Malin Östensson, Jari Martikainen and Marcela Dávila_
+_Modified by Malin Östensson and Jari Martikainen, 2018._
+_Developed by Arvid Sondén and Marcela Dávila, 2016_
