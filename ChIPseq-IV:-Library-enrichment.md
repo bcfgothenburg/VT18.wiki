@@ -6,7 +6,7 @@ and assess the overall signal similarities between libraries (correlation).
 
 ## Library enrichment (deepTools)
 
-[deepTools](https://deeptools.github.io/) is yet another suite of tools for the visualization, 
+[deepTools](https://deeptools.readthedocs.io/en/develop/) is yet another suite of tools for the visualization, 
 quality control and normalization of data from deep-sequencing DNA sequencing experiments. To compute the enrichment, we use ``plotFingerprint``:
 
 ```
